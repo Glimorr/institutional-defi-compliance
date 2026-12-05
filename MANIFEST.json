@@ -1,0 +1,18 @@
+{
+  "README.md": "feefc2fb0e37eed269db3ad99626113abf6c6dce27b57aef30f48f863f570635",
+  "evidence/METHOD.md": "769a5c87831dd283810451cbdd1a652b6f5c75e47f2eeab87c3ad1b5ed1d4502",
+  "evidence/forge-version.txt": "ec6229dfb560cd44caf9830b2dc1f1b41e29369138f237a4eb2e084ec8298e91",
+  "evidence/foundry-integrity.txt": "205fa072bf001cfe71366106e60f77d01a421fbd3c0b244c398aa41e60fd13d1",
+  "evidence/observed-results.json": "528fdc5e10363fab2e95deba940a01f3588a2ab954fd132ad820c964952e03b7",
+  "evidence/run-1-excerpt.txt": "956d8b66ab88cc678b023ee873a8141418db66e9db868da63c66c02cafe5d424",
+  "evidence/run-2-excerpt.txt": "6c240caf363c2b5de635d51453d7e551481d45b3db7f8b00d5ca85f894963927",
+  "evidence/source-check.json": "b2e61967e51e8ef655706c00a7a666c5471ae9cff2b20c97a637681f5a79ffbd",
+  "media/00-deep-answer-cover.png": "7ad9885b2f5c17c568a08b7408d4868d6729090626c54275efedebb0feb06366",
+  "media/01-compliance-framework.png": "4c7f57b9fbb8bd26a8a272aaec86afd29bf335052f25fca872758d5176cef20f",
+  "media/02-institutional-models.png": "439af1dec8c7125ccaa4c7f1a79e7dc5320278107760735fb17e2da7c7d330ea",
+  "media/03-rayls-architecture.png": "e6a4b3093b0e948cf78bce8311a49051459e2ad683dc418e91498a3c534dca43",
+  "media/04-local-study-design.png": "75696ab3c317f94d3ef93ea904fe3376bffb913ed82fc3395beb62c8891941ee",
+  "media/05-observed-governance-results.png": "a5d34bd634fa6781a945fb44702e076e87dc270f6e093484640d0766f3c92029",
+  "media/06-evidence-boundaries.png": "f56a013719ad2ecbe49e42a2c98f79926cf87b2b81e844daeb845f84419466f1",
+  "verify_evidence.py": "6486a53167fa86ab96311aa574c66fa9bb6c5da820208abb67b5cda4946bc968"
+}

@@ -1,0 +1,26 @@
+{
+  "classification": "STATIC_SOURCE_CORRESPONDENCE_ONLY",
+  "commit": "ed8863885c8ed5d5d317d47a34c063907192687a",
+  "checks": [
+    {
+      "path": "src/rayls-protocol-sdk/RaylsApp.sol",
+      "sha256": "d773be9ab9da776e9a959fbc001c26097eb940e3d997195e37ea0daca5b21ccc",
+      "line": 427,
+      "observed": true
+    },
+    {
+      "path": "src/rayls-protocol-sdk/tokens/RaylsErc20Handler.sol",
+      "sha256": "8ecbf6115b0c21d488f07dc84fd491fd757b8fbbb570f02a70f231815a51223c",
+      "line": 506,
+      "observed": true
+    },
+    {
+      "path": "hardhat/test/unit/rayls-node/privacy-node/RNUserGovernanceV1.test.ts",
+      "sha256": "ce565cacb5d0656a705e9ba4ae24ca6d9f785b2a9854c467bc6eea989fccf931",
+      "line": 227,
+      "observed": true
+    }
+  ],
+  "all_observed": true,
+  "limitations": "No compilation, deployment, contract call, asset movement, security assurance or legal compliance verification."
+}
