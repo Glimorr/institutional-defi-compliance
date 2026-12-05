@@ -1,0 +1,13 @@
+Selected lines from the saved local execution log; not a complete transcript.
+Original local log SHA-256: 167945ce530e6520e8c8cf4fb45d85438c5c8c0ac16d24c52c1a0d4e4575eb65
+
+Compiling 445 files with Solc 0.8.24
+Solc 0.8.24 finished in 35.53s
+Compiler run successful with warnings:
+  PENDING: 0 approved of 3 synthetic pairs
+  APPROVAL: A1 and B1 approved; A2 pending
+  REJECTION: A1 rejected; A2 pending; B1 remains approved
+  REAPPROVAL: A1 approved; A2 pending; B1 remains approved
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 2.92ms (1.07ms CPU time)
+Suite result: ok. 18 passed; 0 failed; 0 skipped; finished in 3.24ms (7.68ms CPU time)
+Ran 2 test suites in 16.66ms (6.16ms CPU time): 19 tests passed, 0 failed, 0 skipped (19 total tests)

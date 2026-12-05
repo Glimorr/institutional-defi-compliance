@@ -1,0 +1,7 @@
+# Method and evidence boundaries
+
+The local study ran on December 5, 2026 using native Rayls Sovereign governance source at commit ed8863885c8ed5d5d317d47a34c063907192687a (package 2.6.3-nightly.2), Solidity 0.8.24 and Foundry 1.10.1. The governance authority was mocked. Two synthetic participants and three address pairs were used. One selected pair's recorded status was observed at four stages; two other pairs served as comparisons. The test checked recorded approval status, active flags and approved-pair counts.
+
+The first recorded execution compiled 445 files and passed 18 existing upstream tests plus one added study test. The second execution repeated the same custom test successfully using cached compilation. These are creator-controlled local observations, not two independent deployments. No bridge, lending transaction, real KYC, live funds or production behavior was tested. No vulnerability or security guarantee follows.
+
+The upstream source is available at https://github.com/raylsnetwork/rayls-sovereign-contracts/tree/ed8863885c8ed5d5d317d47a34c063907192687a . Public files here contain selected log excerpts and a transcription of observed results. The original full logs and added fixture remain local pending release review. The original log hashes identify the local records; they do not independently authenticate chronology, authorship or chain execution. The public verifier checks the integrity and internal consistency of this published evidence, not contract execution. A full fresh-runtime reproduction is not provided in this release.

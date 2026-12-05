@@ -1,0 +1,51 @@
+{
+  "classification": "LOCAL_NATIVE_GOVERNANCE_MOCK_AUTHORITY",
+  "commit": "ed8863885c8ed5d5d317d47a34c063907192687a",
+  "package": "2.6.3-nightly.2",
+  "forge": "1.10.1",
+  "solc": "0.8.24",
+  "compiledFiles": 445,
+  "upstreamTests": {
+    "passed": 18,
+    "failed": 0
+  },
+  "researchTests": {
+    "unique": 1,
+    "executions": 2,
+    "passed": 2,
+    "failed": 0
+  },
+  "syntheticParticipants": 2,
+  "pairs": 3,
+  "observations": [
+    {
+      "stage": "Initial",
+      "A1": "Pending",
+      "A2": "Pending",
+      "B1": "Pending"
+    },
+    {
+      "stage": "Approval",
+      "A1": "Approved",
+      "A2": "Pending",
+      "B1": "Approved"
+    },
+    {
+      "stage": "Rejection",
+      "A1": "Rejected",
+      "A2": "Pending",
+      "B1": "Approved"
+    },
+    {
+      "stage": "Reapproval",
+      "A1": "Approved",
+      "A2": "Pending",
+      "B1": "Approved"
+    }
+  ],
+  "note": "Transcribed from the observed logs and assertion checks. No bridge execution, external verification or real assets.",
+  "logSHA256": [
+    "167945ce530e6520e8c8cf4fb45d85438c5c8c0ac16d24c52c1a0d4e4575eb65",
+    "ec203f4befbc116d1b26f8702585941bc8c769d6c456bd153f2176a86b5cd207"
+  ]
+}
