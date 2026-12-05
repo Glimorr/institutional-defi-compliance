@@ -1,5 +1,5 @@
 {
-  "README.md": "ccdb5600f4b0bd0e756ba66fb4d4c402672923cfe9b4b58ce9a50eb4aaf340b6",
+  "README.md": "cde17ab46b7470e0404cb453b647dd6cbaa92b85338817f6d4ad6706f7581c6e",
   "evidence/METHOD.md": "769a5c87831dd283810451cbdd1a652b6f5c75e47f2eeab87c3ad1b5ed1d4502",
   "evidence/forge-version.txt": "ec6229dfb560cd44caf9830b2dc1f1b41e29369138f237a4eb2e084ec8298e91",
   "evidence/foundry-integrity.txt": "205fa072bf001cfe71366106e60f77d01a421fbd3c0b244c398aa41e60fd13d1",
@@ -14,5 +14,7 @@
   "media/04-local-study-design.png": "75696ab3c317f94d3ef93ea904fe3376bffb913ed82fc3395beb62c8891941ee",
   "media/05-observed-governance-results.png": "a5d34bd634fa6781a945fb44702e076e87dc270f6e093484640d0766f3c92029",
   "media/06-evidence-boundaries.png": "f56a013719ad2ecbe49e42a2c98f79926cf87b2b81e844daeb845f84419466f1",
+  "media/education-youtube-thumbnail.jpg": "03d4d08d7f80505c0d554131b45065f2b94d34b64ef3f8d1bac795c7d8093ca4",
+  "media/research-youtube-thumbnail.jpg": "585e564945f03958662c33261540d71eca6e43830fe85bf6cf1c031f73c88dca",
   "verify_evidence.py": "6486a53167fa86ab96311aa574c66fa9bb6c5da820208abb67b5cda4946bc968"
 }

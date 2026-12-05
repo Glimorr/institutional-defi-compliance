@@ -14,6 +14,10 @@ The table compares where each model places its controls and what its sources est
 
 ![Three institutional DeFi approaches: Project Guardian, Aave Horizon and Rayls Sovereign.](media/02-institutional-models.png)
 
+[![Watch the educational film: institutional DeFi and compliance.](media/education-youtube-thumbnail.jpg)](https://www.youtube.com/watch?v=akO1uapj9go)
+
+[Watch the educational film on YouTube (2:59).](https://www.youtube.com/watch?v=akO1uapj9go)
+
 ## Where compliance controls sit
 
 Before using DeFi, a bank needs to decide which participants, assets and applications it can accept. It also needs a way to monitor transactions and keep records for review. The [FATF 2026 report](https://www.fatf-gafi.org/en/publications/Virtualassets/targeted-report-decentralised-finance-2026.html) discusses financial-crime risks in DeFi. Its guidance does not determine whether an individual transaction meets local law.
@@ -36,6 +40,14 @@ After the approval stage, A1 was rejected and approved again. A2 stayed pending,
 ![Observed eligibility states at four stages in the local fixture.](media/05-observed-governance-results.png)
 
 The test measured recorded governance states in a local environment with a mocked authority. It did not execute a bridge or a lending transaction, verify real identities or establish production compliance. The second run was a local repeat, not independent replication.
+
+[![Watch the local governance research film.](media/research-youtube-thumbnail.jpg)](https://www.youtube.com/watch?v=Qx4XNZ_c67U)
+
+[Watch the local research film on YouTube (2:46).](https://www.youtube.com/watch?v=Qx4XNZ_c67U)
+
+## Explore the interactive study
+
+[The Compliance Journey](https://glimorr.github.io/institutional-defi-compliance/) follows an illustrative institutional record through the control stages and replays the four observed local governance states. It includes the two published films and links to the recorded evidence. The illustrations are conceptual, not live transaction footage.
 
 ## Evidence integrity
 
