@@ -1,0 +1,12 @@
+MAINNET / SUPPLEMENTAL CURRENT STATE CHECK
+Read-only RPC. Archived observation at block 15,873,105 is a separate result.
+The RPC reported historical state pruned; no historical-state recheck claimed.
+Chain ID: 72957 | Current pinned block: 15887709
+Block hash: 0xa869211c16400df512c5a67a0ba5528efe6c3c712e5c5791e5109bf62586bd66
+Block time: 2026-12-06T05:03:10+00:00
+Vault: 0x1811630b90e6966573e809270a5e9316a25de6fe
+[PASS] Version result matches saved v0.6.0
+[PASS] Previously listed address: allowed
+[PASS] Zero address: not allowed
+[PASS] Current pinned-block checks; not the historical state.
+No deposit, KYC, customer adoption or production security claim.

@@ -1,0 +1,5 @@
+# Supplemental mainnet eligibility-state observation
+
+On 6 December 2026 at the pinned block 15,887,709, the read-only Rayls mainnet RPC returned the same three values as the earlier recorded observation at block 15,873,105: version v0.6.0, previously listed address allowed, zero address not allowed. Chain ID 72957; block hash 0xa869211c16400df512c5a67a0ba5528efe6c3c712e5c5791e5109bf62586bd66. The original historical block remained identifiable, but the RPC reported historical state pruned during the later recording. This is a separate recorded current-state check, not a successful requery of the earlier historical state.
+
+The JSON contains the seven recorded RPC requests and responses. The terminal text records the observed check. All three call arguments (except the block tag) and returned values match the earlier archived calls. No transaction, deposit, KYC, customer adoption or production security assertion is established. File hashes establish archive integrity, not live verification or independent consensus. The original research archive and its manifest are unchanged.
