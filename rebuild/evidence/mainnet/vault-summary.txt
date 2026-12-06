@@ -1,0 +1,6 @@
+Pinned block 15873105 0xc6867a64f0e6745ee4f64223eecc0d7a4b1fcc4bcca174c0ecab08e403018c64
+Proxy bytecode bytes 1449
+EIP1967 storage 0x000000000000000000000000d04deaba7fd06634764cbffe140011c69063ac77
+Version v0.6.0
+isAllowed listed-address True
+isAllowed zero-address False

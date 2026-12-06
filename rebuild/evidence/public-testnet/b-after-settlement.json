@@ -1,0 +1,180 @@
+{
+  "text": "ENYGMA\nRayls Public Chain Testnet\n@glimorw1b4bc9g\n\n$6.96\n\nEVM\n0xb876…25B8\n(opens in a new tab)\nEnygma Spend\n0x0e9faf00…7cd89f04\nEnygma View\n0x87067aea…6ba97922\nSend\nReceive\nSwap\nDvP\nFaucet\nInvite\nAssets\nDvPs\nInvites\nActivity\nPublic\nEveryone\nShielded\nyou + auditor\nUnder offer\nyou, recipient + auditor\nTotal\n\n$USDr\n\nPublic\n5\n\nShield\n\nShielded\n0.37\n\nUnshield\n\nUnder offer\n0\n\nTotal\n5.37\n\n$5.37\n\nNotes\n\n$RLS\n\nPays gas\n\nPublic\n833.927\n\nShield\n\nShielded\n1,269.83\n\nUnshield\n\nUnder offer\n0\n\nTotal\n2,103.757\n\n$1.59\n\nNotes\nAdd tokens\nNFTs\n\nNone yet. NFTs you shield here move privately, like tokens.\n\nAdd NFTs\nWho can see what?\n\nRayls Testnet Explorer\n(opens in a new tab)\nEvery Enygma transaction\n(opens in a new tab)\n\n",
+  "controls": [
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "aria": "Rayls products",
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Rayls Public Chain Testnet",
+      "aria": "Chain: Rayls Public Chain Testnet. Switch chain",
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "@glimorw1b4bc9g",
+      "aria": "Account: @glimorw1b4bc9g",
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "aria": "Copy your EVM address",
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "aria": "Copy your spend key",
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "aria": "Copy your view key",
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Notes",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Notes",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Scroll to learn more",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Turn off",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "aria": "Close",
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "0",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "1",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "2",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "3",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "4",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "5",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "6",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "7",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "8",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "9",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "10",
+      "aria": null,
+      "placeholder": null,
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "text": "",
+      "aria": null,
+      "placeholder": "Optional",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Send feedback",
+      "aria": null,
+      "placeholder": null,
+      "disabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "aria": "Close help",
+      "placeholder": null,
+      "disabled": false
+    }
+  ]
+}

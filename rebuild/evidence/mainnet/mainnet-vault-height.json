@@ -1,0 +1,15 @@
+{
+  "retrieved_utc": "2026-12-05T23:50:21.562383+00:00",
+  "url": "https://mainnet-rpc.rayls.com/",
+  "request": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "eth_blockNumber",
+    "params": []
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": "0xf23451"
+  }
+}

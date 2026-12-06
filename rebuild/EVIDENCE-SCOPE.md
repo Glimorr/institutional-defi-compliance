@@ -1,0 +1,7 @@
+# Evidence scope — 6 December 2026
+
+This is a curated release candidate. The unfiltered original traces and diagnostic records remain in a private research archive. The original baseline file contains all three completed baseline transfers and policy observations but omits an unresolved attempt and its diagnostic record. The controls file omits a private recovery-reference row. The corresponding original archived receipt recheck is filtered to 86 matching public-candidate rows. The complete private recheck had 87 rows; the second deployment has 28, and four ordinary follow-up transfers have eight additional receipts. Do not count the unpublished receipt as independently inspectable here.
+
+The counts of 18 completed core transfers and four additional completed unrestricted transfers do not measure all attempted operations or uninterrupted service reliability. The core matched-direction policy tests were independently repeated on a second local deployment. DvP and audit observations came from the first deployment. No claim of production impact, external auditor access, real funds, or legal compliance certification.
+
+Historical local RPC rechecks authenticate observations within the two research deployments; external readers cannot use a public explorer for those local receipts. Public testnet and mainnet observations can be re-queried from official RPC while historical data remains available. File integrity is not chain authentication.

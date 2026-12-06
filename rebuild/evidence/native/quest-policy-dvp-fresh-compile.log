@@ -1,0 +1,1433 @@
+Compiling 446 files with Solc 0.8.24
+Solc 0.8.24 finished in 35.37s
+Compiler run successful with warnings:
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Restricted.t.sol:43:5:
+   |
+43 |     uint64 constant ADMIN = 0;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:10:1:
+   |
+10 | uint64 constant ADMIN = 0;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Restricted.t.sol:44:5:
+   |
+44 |     uint64 constant PUBLIC = 1;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:11:1:
+   |
+11 | uint64 constant PUBLIC = 1;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Restricted.t.sol:45:5:
+   |
+45 |     uint64 constant TOKEN_OWNER = 2;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:12:1:
+   |
+12 | uint64 constant TOKEN_OWNER = 2;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/ParticipantStorageReplica/ParticipantStorageReplicaV1.sol:55:32:
+   |
+55 |     function _authorizeUpgrade(address newImplementation) internal override {
+   |                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/privateHub/ResourceRegistry/ResourceRegistryV1.sol:88:32:
+   |
+88 |     function _authorizeUpgrade(address newImplementation) internal override {
+   |                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/AbstractCoinVault.sol:92:17:
+   |
+92 |     constructor(address dvpAddress, address dvpTeleportAddress, address authority_) Merkle() {
+   |                 ^^^^^^^^^^^^^^^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:55:22:
+   |
+55 |         dvpSels[0] = this.initializeVault.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:56:22:
+   |
+56 |         dvpSels[1] = this.insertCommitmentsFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:57:22:
+   |
+57 |         dvpSels[2] = this.nullifyFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:58:22:
+   |
+58 |         dvpSels[3] = this.unlockFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:59:22:
+   |
+59 |         dvpSels[4] = this.lockCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:60:22:
+   |
+60 |         dvpSels[5] = this.unlockCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:61:22:
+   |
+61 |         dvpSels[6] = this.nullifyCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:62:22:
+   |
+62 |         dvpSels[7] = this.registerCoins.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:63:22:
+   |
+63 |         dvpSels[8] = this.addPendingProofReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:65:22:
+   |
+65 |         dvpSels[9] = this.deposit.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:66:23:
+   |
+66 |         dvpSels[10] = this.withdraw.selector;
+   |                       ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:67:23:
+   |
+67 |         dvpSels[11] = this.transfer.selector;
+   |                       ^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:44:9:
+   |
+44 |         uint256 treeDepth,
+   |         ^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:114:9:
+    |
+114 |         uint256[] memory params,
+    |         ^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:115:9:
+    |
+115 |         address recipient,
+    |         ^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:165:9:
+    |
+165 |         uint256[] memory params,
+    |         ^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:166:9:
+    |
+166 |         IDvp.ProofReceipt memory receipt
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:97:24:
+   |
+97 |         ownerSels[0] = this.addEnygmaDvpIntegrationAddress.selector;
+   |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:98:24:
+   |
+98 |         ownerSels[1] = this.initializeDvp.selector;
+   |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:99:24:
+   |
+99 |         ownerSels[2] = this.registerAssetGroup.selector;
+   |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:100:24:
+    |
+100 |         ownerSels[3] = this.registerSwapGroupPair.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:101:24:
+    |
+101 |         ownerSels[4] = this.registerExchangeGroupPair.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:102:24:
+    |
+102 |         ownerSels[5] = this.registerVault.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:103:24:
+    |
+103 |         ownerSels[6] = this.registerZkAuction.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:104:24:
+    |
+104 |         ownerSels[7] = this.registerAuditor.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:105:24:
+    |
+105 |         ownerSels[8] = this.unregisterAuditor.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:106:24:
+    |
+106 |         ownerSels[9] = this.registerBroker.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:107:25:
+    |
+107 |         ownerSels[10] = this.addTokenToGroup.selector;
+    |                         ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:108:25:
+    |
+108 |         ownerSels[11] = this.addVaultToGroup.selector;
+    |                         ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:112:25:
+    |
+112 |         enygmaSels[0] = this.depositEnygma.selector;
+    |                         ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:113:25:
+    |
+113 |         enygmaSels[1] = this.withdrawEnygma.selector;
+    |                         ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:114:25:
+    |
+114 |         enygmaSels[2] = this.mixFunds.selector;
+    |                         ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:118:24:
+    |
+118 |         vaultSels[0] = this.checkAndRegisterChallenge.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:119:24:
+    |
+119 |         vaultSels[1] = this.addTokenToGroup.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:120:24:
+    |
+120 |         vaultSels[2] = this.addVaultToGroup.selector;
+    |                        ^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:83:9:
+   |
+83 |         address enygmaFactoryAddress,
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:84:9:
+   |
+84 |         address dvpErc721FactoryAddress,
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:85:9:
+   |
+85 |         address dvpErc1155FactoryAddress,
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-Payments/DvpIntegrationCreator.sol:12:9:
+   |
+12 |         address _settingsContract
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-node/rayls-privacy-node/RNMessageExecutorV1.sol:95:102:
+   |
+95 |  ... 32 messageId, uint256 fromChainId, address from) external virtual override onlyEnd ...
+   |                                         ^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-node/rayls-privacy-node/RNMessageExecutorV1.sol:170:32:
+    |
+170 |     function _authorizeUpgrade(address newImplementation) internal override {
+    |                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/rayls-node/rayls-privacy-node/RNUserGovernanceV1.sol:584:5:
+    |
+584 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/rayls-protocol/ParticipantStorageReplica/ParticipantStorageReplicaV1.sol:55:5:
+   |
+55 |     function _authorizeUpgrade(address newImplementation) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/privateHub/ParticipantStorage/ParticipantStorageV1.sol:48:5:
+   |
+48 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/privateHub/ResourceRegistry/ResourceRegistryV1.sol:88:5:
+   |
+88 |     function _authorizeUpgrade(address newImplementation) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to pure
+   --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:164:5:
+    |
+164 |     function verifyOwnership(
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/privateHub/TokenRegistry/TokenRegistryV1.sol:68:5:
+   |
+68 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/rayls-protocol/Enygma/Enygma-Payments/EnygmaDvpIntegration.sol:338:5:
+    |
+338 |     function _prepareAndVerify(
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/privateHub/Teleport/TeleportV1.sol:114:5:
+    |
+114 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/rayls-node/rayls-privacy-node/RNMessageExecutorV1.sol:170:5:
+    |
+170 |     function _authorizeUpgrade(address newImplementation) internal override {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Enumeration.t.sol:33:5:
+   |
+33 |     uint64 constant ADMIN = 0;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:10:1:
+   |
+10 | uint64 constant ADMIN = 0;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Enumeration.t.sol:34:5:
+   |
+34 |     uint64 constant PUBLIC = 1;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:11:1:
+   |
+11 | uint64 constant PUBLIC = 1;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Enumeration.t.sol:35:5:
+   |
+35 |     uint64 constant TOKEN_OWNER = 2;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:12:1:
+   |
+12 | uint64 constant TOKEN_OWNER = 2;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:63:22:
+   |
+63 |         dvpSels[0] = this.initializeVault.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:64:22:
+   |
+64 |         dvpSels[1] = this.insertCommitmentsFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:65:22:
+   |
+65 |         dvpSels[2] = this.nullifyFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:66:22:
+   |
+66 |         dvpSels[3] = this.unlockFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:67:22:
+   |
+67 |         dvpSels[4] = this.lockCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:68:22:
+   |
+68 |         dvpSels[5] = this.unlockCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:69:22:
+   |
+69 |         dvpSels[6] = this.nullifyCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:70:22:
+   |
+70 |         dvpSels[7] = this.registerCoins.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:71:22:
+   |
+71 |         dvpSels[8] = this.addPendingProofReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:72:22:
+   |
+72 |         dvpSels[9] = this.deposit.selector;
+   |                      ^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:55:9:
+   |
+55 |         uint256 treeDepth,
+   |         ^^^^^^^^^^^^^^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:75:22:
+   |
+75 |         dvpSels[0] = this.initializeVault.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:76:22:
+   |
+76 |         dvpSels[1] = this.insertCommitmentsFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:77:22:
+   |
+77 |         dvpSels[2] = this.nullifyFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:78:22:
+   |
+78 |         dvpSels[3] = this.unlockFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:79:22:
+   |
+79 |         dvpSels[4] = this.lockCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:80:22:
+   |
+80 |         dvpSels[5] = this.unlockCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:81:22:
+   |
+81 |         dvpSels[6] = this.nullifyCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:82:22:
+   |
+82 |         dvpSels[7] = this.registerCoins.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:83:22:
+   |
+83 |         dvpSels[8] = this.addPendingProofReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:84:22:
+   |
+84 |         dvpSels[9] = this.deposit.selector;
+   |                      ^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:67:9:
+   |
+67 |         uint256 treeDepth,
+   |         ^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:359:9:
+    |
+359 |         uint numberOfOutputs
+    |         ^^^^^^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/rayls-protocol/RaylsMessageExecutor/RaylsMessageExecutorV1.sol:43:5:
+   |
+43 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to pure
+  --> src/rayls-protocol/TokenRegistry/modules/TokenCore/PNTokenCoreLib.sol:40:5:
+   |
+40 |     function getTokenStandard(address tokenAddress) public view returns (SharedObjects.ErcStandard) {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-protocol/Endpoint/EndpointV1.sol:631:32:
+    |
+631 |     function _authorizeUpgrade(address newImplementation) internal override {
+    |                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/rayls-protocol/Endpoint/EndpointV1.sol:631:5:
+    |
+631 |     function _authorizeUpgrade(address newImplementation) internal override {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/privateHub/ParticipantStorage/modules/ParticipantCore/ParticipantCoreV1.sol:61:5:
+   |
+61 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/privateHub/ParticipantStorage/modules/AuditManager/AuditManagerV1.sol:74:5:
+   |
+74 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/test/unit/security/F19_GrantRole_Global_TokenOwner_CrossTokenMasterKey.t.sol:241:24:
+    |
+241 |         ownerSels[0] = this.mint.selector;
+    |                        ^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/PNCommunicator/PNCommunicatorV1.sol:32:32:
+   |
+32 |     function _authorizeUpgrade(address _newImplementation) virtual internal override {
+   |                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:86:5:
+   |
+86 |     uint64 constant ADMIN = 0;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:10:1:
+   |
+10 | uint64 constant ADMIN = 0;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:87:5:
+   |
+87 |     uint64 constant PUBLIC = 1;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:11:1:
+   |
+11 | uint64 constant PUBLIC = 1;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:88:5:
+   |
+88 |     uint64 constant TOKEN_OWNER = 2;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:12:1:
+   |
+12 | uint64 constant TOKEN_OWNER = 2;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:16:24:
+   |
+16 |         ownerSels[0] = this.mint.selector;
+   |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:17:24:
+   |
+17 |         ownerSels[1] = this.burn.selector;
+   |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:19:26:
+   |
+19 |         relayerSels[0] = this.crossMint.selector;
+   |                          ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:34:24:
+   |
+34 |         ownerSels[0] = this.doSomething.selector;
+   |                        ^^^^
+
+Warning (2072): Unused local variable.
+   --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:426:9:
+    |
+426 |         MockSelfRegisteringToken tokenA = new MockSelfRegisteringToken(address(manager), deployer);
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:85:9:
+   |
+85 |         address dvpContractAddress,
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:117:5:
+    |
+117 |     function dvpContractAddress() public view returns (address){
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2519): This declaration shadows an existing declaration.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:133:9:
+    |
+133 |         address hashContractAddress,
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:121:5:
+    |
+121 |     function hashContractAddress() public view returns (address){
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2519): This declaration shadows an existing declaration.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:134:9:
+    |
+134 |         address verifierContractAddress
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:125:5:
+    |
+125 |     function verifierContractAddress() public view returns (address){
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (6321): Unnamed return variable can remain unassigned. Add an explicit return with value to all non-reverting code paths or name the variable.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:579:28:
+    |
+579 |         ) internal returns(bool){
+    |                            ^^^^
+
+Warning (6321): Unnamed return variable can remain unassigned. Add an explicit return with value to all non-reverting code paths or name the variable.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:593:24:
+    |
+593 |     ) internal returns(bool){
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:95:24:
+   |
+95 |         ownerSels[0] = this.registerAuctioneer.selector;
+   |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:96:24:
+   |
+96 |         ownerSels[1] = this.privateOpeningReceipt.selector;
+   |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:100:22:
+    |
+100 |         dvpSels[0] = this.initializeZkAuction.selector;
+    |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:101:22:
+    |
+101 |         dvpSels[1] = this.checkAndRegisterChallenge.selector;
+    |                      ^^^^
+
+Warning (2072): Unused local variable.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:310:9:
+    |
+310 |         uint256 bidVaultIdFromStatement = bidReceipt.statement[3];
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:321:9:
+    |
+321 |         uint256 vaultId = _auctions[auctionId].vaultId;
+    |         ^^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:480:9:
+    |
+480 |         BidStateEnum winningBidState = _auctions[auctionId].bids[winningBlindedBid].bidState;
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:637:9:
+    |
+637 |         BidStateEnum winningBidState = _auctions[auctionId].bids[winningBlindedBid].bidState;
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:279:5:
+    |
+279 |     function _checkItemGroupMembership(uint256[] memory uniqueIdParams, uint256 itemVaultId, uint256 itemGroupId) internal returns (bool){
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:628:5:
+    |
+628 |     function _verifyNotWinningProofs(uint256 auctionId, 
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:703:5:
+    |
+703 |     function _getCommitment(uint256 uniqueId, 
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to pure
+   --> src/rayls-protocol/Enygma/Enygma-DVP/ZkAuction.sol:712:5:
+    |
+712 |     function _recomputeLoserBid(uint winningBlindedBid, uint bidDiff) internal returns (uint256){
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+    --> src/test/unit/access-control/AuthV3_BusinessRequirements.t.sol:1197:5:
+     |
+1197 |     function test_BR11_adminRole_isSelfAdministered() public {
+     |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to pure
+   --> src/rayls-node/rayls-privacy-node/RNContractFactoryV1.sol:312:5:
+    |
+312 |     function _isRaylsToken(address token) internal view returns (bool supported) {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-node/rayls-privacy-node/RNMessageDispatcherV1.sol:133:32:
+    |
+133 |     function _authorizeUpgrade(address newImplementation) internal override {
+    |                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/privateHub/ParticipantStorage/modules/EnygmaManager/EnygmaManagerV1.sol:54:5:
+   |
+54 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/rayls-node/rayls-privacy-node/RNMessageDispatcherV1.sol:133:5:
+    |
+133 |     function _authorizeUpgrade(address newImplementation) internal override {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (5740): Unreachable code.
+  --> src/rayls-node/rayls-privacy-node/RNReentrancyGuardV1.sol:52:9:
+   |
+52 |         _send_entered_state = _NOT_ENTERED;
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1.t.sol:31:5:
+   |
+31 |     uint64 constant ADMIN = 0;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:10:1:
+   |
+10 | uint64 constant ADMIN = 0;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1.t.sol:32:5:
+   |
+32 |     uint64 constant PUBLIC = 1;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:11:1:
+   |
+11 | uint64 constant PUBLIC = 1;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (9302): Return value of low-level calls not used.
+  --> src/test/unit/security/SEC003_ReentrancyGuard_Initialization.t.sol:70:13:
+   |
+70 |             callback.call(abi.encodeWithSignature("attack()"));
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (9302): Return value of low-level calls not used.
+  --> src/test/unit/security/SEC003_ReentrancyGuard_Initialization.t.sol:77:13:
+   |
+77 |             callback.call(abi.encodeWithSignature("attack()"));
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/AssetGroup.sol:88:9:
+   |
+88 |         bool isFungible,
+   |         ^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+   --> src/rayls-protocol/Enygma/Enygma-DVP/AssetGroup.sol:105:5:
+    |
+105 |     function isFungible()
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Bitmap.t.sol:21:5:
+   |
+21 |     uint64 constant ADMIN = 0;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:10:1:
+   |
+10 | uint64 constant ADMIN = 0;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Bitmap.t.sol:22:5:
+   |
+22 |     uint64 constant PUBLIC = 1;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:11:1:
+   |
+11 | uint64 constant PUBLIC = 1;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Bitmap.t.sol:23:5:
+   |
+23 |     uint64 constant TOKEN_OWNER = 2;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:12:1:
+   |
+12 | uint64 constant TOKEN_OWNER = 2;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2319): This declaration shadows a builtin symbol.
+  --> src/test/unit/modules/MessageReceiver_AccessControl.t.sol:76:9:
+   |
+76 |         RaylsMessage memory msg;
+   |         ^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2319): This declaration shadows a builtin symbol.
+   --> src/test/unit/modules/MessageReceiver_AccessControl.t.sol:154:9:
+    |
+154 |         RaylsMessage memory msg;
+    |         ^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (6321): Unnamed return variable can remain unassigned. Add an explicit return with value to all non-reverting code paths or name the variable.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/AssetGroup.sol:143:34:
+    |
+143 |     ) public restricted returns (bool){
+    |                                  ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/AssetGroup.sol:77:20:
+   |
+77 |       dvpSels[0] = this.initializeAssetGroup.selector;
+   |                    ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/AssetGroup.sol:78:20:
+   |
+78 |       dvpSels[1] = this.insertTokenMember.selector;
+   |                    ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/AssetGroup.sol:79:20:
+   |
+79 |       dvpSels[2] = this.insertVaultMember.selector;
+   |                    ^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/AssetGroup.sol:117:9:
+    |
+117 |         uint256 vaultId,
+    |         ^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/AssetGroup.sol:141:9:
+    |
+141 |         uint256 vaultId,
+    |         ^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/test/unit/access-control/EndpointV1_SendGating_AuthV3.t.sol:25:5:
+   |
+25 |     function sendBatch(DestinationPayloadRequest[] calldata) external override restricted returns (bytes32) { return 0; }
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/test/unit/access-control/RaylsAccessManagerV1_Bitmap.t.sol:309:5:
+    |
+309 |     function test_unmappedSelector_onlyAdminCanCall() public {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/test/unit/access-control/RaylsAccessManagerV1_Bitmap.t.sol:349:5:
+    |
+349 |     function test_roleIds_startAt3() public {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+
+Ran 2 tests for src/test/unit/enygma/QuestPolicyDvP.t.sol:QuestPolicyDvPTest
+[PASS] test_roleRestrictedPolicyChangeAndRestoration() (gas: 1111627)
+Logs:
+  ROLE: ordinary policy changes rejected; configured officer restriction/restoration executed
+
+Traces:
+  [1136427] QuestPolicyDvPTest::test_roleRestrictedPolicyChangeAndRestoration()
+    ├─ [0] VM::addr(<pk>) [staticcall]
+    │   └─ ← [Return] synthetic-compliance-officer: [0xA8Def462d975a2A764425d999d9E657f1d2F0781]
+    ├─ [0] VM::label(synthetic-compliance-officer: [0xA8Def462d975a2A764425d999d9E657f1d2F0781], "synthetic-compliance-officer")
+    │   └─ ← [Return]
+    ├─ [0] VM::addr(<pk>) [staticcall]
+    │   └─ ← [Return] ordinary-participant: [0xa3cCd8e81C4f37Aaf233b20fEb9582D19464d4CD]
+    ├─ [0] VM::label(ordinary-participant: [0xa3cCd8e81C4f37Aaf233b20fEb9582D19464d4CD], "ordinary-participant")
+    │   └─ ← [Return]
+    ├─ [130554] ERC1967Proxy::fallback(ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], [0xe08ac15e, 0xf7bb5fad], [1234])
+    │   ├─ [103129] RaylsAccessManagerV1::addFunctionAllowedRoles(ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], [0xe08ac15e, 0xf7bb5fad], [1234]) [delegatecall]
+    │   │   ├─ [98343] AccessManagerRoleConfigLib::addFunctionAllowedRoles(ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], [0xe08ac15e, 0xf7bb5fad], [1234]) [delegatecall]
+    │   │   │   ├─ emit FunctionAllowedRoleAdded(managedContract: ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], selector: 0xe08ac15e, roleId: 1234)
+    │   │   │   ├─ emit FunctionAllowedRoleAdded(managedContract: ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], selector: 0xf7bb5fad, roleId: 1234)
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [172361] ERC1967Proxy::fallback(1234, synthetic-compliance-officer: [0xA8Def462d975a2A764425d999d9E657f1d2F0781], 0)
+    │   ├─ [145750] RaylsAccessManagerV1::grantRole(1234, synthetic-compliance-officer: [0xA8Def462d975a2A764425d999d9E657f1d2F0781], 0) [delegatecall]
+    │   │   ├─ [142131] AccessManagerRoleConfigLib::grantRole(1234, synthetic-compliance-officer: [0xA8Def462d975a2A764425d999d9E657f1d2F0781], 0) [delegatecall]
+    │   │   │   ├─ emit RoleGranted(roleId: 1234, account: synthetic-compliance-officer: [0xA8Def462d975a2A764425d999d9E657f1d2F0781], executionDelay: 0, activeSince: 1, grantor: QuestPolicyDvPTest: [0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496])
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [0] VM::prank(ordinary-participant: [0xa3cCd8e81C4f37Aaf233b20fEb9582D19464d4CD])
+    │   └─ ← [Return]
+    ├─ [0] VM::expectRevert(custom error 0xf4844814)
+    │   └─ ← [Return]
+    ├─ [55513] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200])
+    │   ├─ [28605] TokenRegistryV1::freezeToken(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200]) [delegatecall]
+    │   │   ├─ [22159] ERC1967Proxy::fallback(ordinary-participant: [0xa3cCd8e81C4f37Aaf233b20fEb9582D19464d4CD], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xe08ac15e) [staticcall]
+    │   │   │   ├─ [17251] RaylsAccessManagerV1::canCall(ordinary-participant: [0xa3cCd8e81C4f37Aaf233b20fEb9582D19464d4CD], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xe08ac15e) [delegatecall]
+    │   │   │   │   ├─ [13275] AccessManagerAuthLib::canCall(ordinary-participant: [0xa3cCd8e81C4f37Aaf233b20fEb9582D19464d4CD], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xe08ac15e) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false, 0, false
+    │   │   │   │   └─ ← [Return] false, 0, false
+    │   │   │   └─ ← [Return] false, 0, false
+    │   │   └─ ← [Revert] RaylsAccessManaged__Unauthorized(0xa3cCd8e81C4f37Aaf233b20fEb9582D19464d4CD)
+    │   └─ ← [Revert] RaylsAccessManaged__Unauthorized(0xa3cCd8e81C4f37Aaf233b20fEb9582D19464d4CD)
+    ├─ [17838] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   ├─ [12942] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   ├─ [7391] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   ├─ [2495] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   └─ ← [Return] false
+    ├─ [129655] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10] }), [], 0x)
+    │   ├─ [0] enygma1::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma1::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085
+    │   ├─ [0] enygma1::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 200
+    │   ├─ [17838] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   ├─ [12942] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   ├─ [7391] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   │   ├─ [2495] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   ├─ [0] enygma1::dvpValidateTransferInputs(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] })) [staticcall]
+    │   │   └─ ← [Return]
+    │   ├─ [0] verifier1::verifyProof([0, 0], [[0, 0], [0, 0]], [0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10]) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma1::dvpFinalisePendingTransactions(0)
+    │   │   └─ ← [Return]
+    │   ├─ [22544] QuestDepositRecorder::depositEnygma(1, 10)
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma1::dvpAddPendingTransaction(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }), 4)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma1::dvpSendEvents(ExtractedProofData({ k: 2, proofLength: 18, arrayHashSecrets: [0, 0], publicKeys: [0, 0], balances: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], commitments: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], nullifier: 0, blockNumber: 0, chainIds: [0, 0], messageTags: [0, 0] }), [], 0x)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma1::dvpSetLastblockNumPending(0)
+    │   │   └─ ← [Return]
+    │   ├─ emit DepositToDvpSuccessful(commitment: 10, enygmaContractAddress: enygma1: [0x8B4D23EC2787E5005677972e6570101738Ae558C])
+    │   └─ ← [Return] true
+    ├─ [0] VM::prank(synthetic-compliance-officer: [0xA8Def462d975a2A764425d999d9E657f1d2F0781])
+    │   └─ ← [Return]
+    ├─ [173310] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200])
+    │   ├─ [146409] TokenRegistryV1::freezeToken(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200]) [delegatecall]
+    │   │   ├─ [27972] ERC1967Proxy::fallback(synthetic-compliance-officer: [0xA8Def462d975a2A764425d999d9E657f1d2F0781], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xe08ac15e) [staticcall]
+    │   │   │   ├─ [23064] RaylsAccessManagerV1::canCall(synthetic-compliance-officer: [0xA8Def462d975a2A764425d999d9E657f1d2F0781], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xe08ac15e) [delegatecall]
+    │   │   │   │   ├─ [19088] AccessManagerAuthLib::canCall(synthetic-compliance-officer: [0xA8Def462d975a2A764425d999d9E657f1d2F0781], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xe08ac15e) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] true, 0, false
+    │   │   │   │   └─ ← [Return] true, 0, false
+    │   │   │   └─ ← [Return] true, 0, false
+    │   │   ├─ [106965] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200])
+    │   │   │   ├─ [102060] TokenFreezeManagerV1::freezeToken(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200]) [delegatecall]
+    │   │   │   │   ├─ [0] endpoint-stub::sendToResourceId(0, 0x0000000000000000000000000000000000000000000000000000000000000003, 0x9eb7b4eb00000000000000000000000000000000000000000000000000000000000000208271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e0850000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000c8, 0x, 0x, 0x, BridgedTransferMetadata({ assetType: 0, id: 0, from: 0x0000000000000000000000000000000000000000, to: 0x0000000000000000000000000000000000000000, tokenAddress: 0x0000000000000000000000000000000000000000, amount: 0 }))
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   │   ├─ emit TokenFreezeStatusChanged(resourceId: 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, chainIds: [200], action: 1)
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   └─ ← [Return]
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [0] VM::expectRevert(EnygmaDvpIntegration__TokenFrozen())
+    │   └─ ← [Return]
+    ├─ [69810] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11] }), [], 0x)
+    │   ├─ [0] enygma1::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma1::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085
+    │   ├─ [0] enygma1::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 200
+    │   ├─ [25002] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   ├─ [20106] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   ├─ [14555] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   │   ├─ [9659] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] true
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   └─ ← [Return] true
+    │   │   └─ ← [Return] true
+    │   └─ ← [Revert] EnygmaDvpIntegration__TokenFrozen()
+    ├─ [2441] QuestDepositRecorder::deposits(1) [staticcall]
+    │   └─ ← [Return] 1
+    ├─ [0] VM::prank(ordinary-participant: [0xa3cCd8e81C4f37Aaf233b20fEb9582D19464d4CD])
+    │   └─ ← [Return]
+    ├─ [0] VM::expectRevert(custom error 0xf4844814)
+    │   └─ ← [Return]
+    ├─ [55942] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200])
+    │   ├─ [29034] TokenRegistryV1::unfreezeToken(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200]) [delegatecall]
+    │   │   ├─ [22159] ERC1967Proxy::fallback(ordinary-participant: [0xa3cCd8e81C4f37Aaf233b20fEb9582D19464d4CD], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xf7bb5fad) [staticcall]
+    │   │   │   ├─ [17251] RaylsAccessManagerV1::canCall(ordinary-participant: [0xa3cCd8e81C4f37Aaf233b20fEb9582D19464d4CD], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xf7bb5fad) [delegatecall]
+    │   │   │   │   ├─ [13275] AccessManagerAuthLib::canCall(ordinary-participant: [0xa3cCd8e81C4f37Aaf233b20fEb9582D19464d4CD], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xf7bb5fad) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false, 0, false
+    │   │   │   │   └─ ← [Return] false, 0, false
+    │   │   │   └─ ← [Return] false, 0, false
+    │   │   └─ ← [Revert] RaylsAccessManaged__Unauthorized(0xa3cCd8e81C4f37Aaf233b20fEb9582D19464d4CD)
+    │   └─ ← [Revert] RaylsAccessManaged__Unauthorized(0xa3cCd8e81C4f37Aaf233b20fEb9582D19464d4CD)
+    ├─ [25002] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   ├─ [20106] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   ├─ [14555] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   ├─ [9659] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   └─ ← [Return] true
+    │   │   └─ ← [Return] true
+    │   └─ ← [Return] true
+    ├─ [0] VM::prank(synthetic-compliance-officer: [0xA8Def462d975a2A764425d999d9E657f1d2F0781])
+    │   └─ ← [Return]
+    ├─ [108780] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200])
+    │   ├─ [81879] TokenRegistryV1::unfreezeToken(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200]) [delegatecall]
+    │   │   ├─ [27972] ERC1967Proxy::fallback(synthetic-compliance-officer: [0xA8Def462d975a2A764425d999d9E657f1d2F0781], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xf7bb5fad) [staticcall]
+    │   │   │   ├─ [23064] RaylsAccessManagerV1::canCall(synthetic-compliance-officer: [0xA8Def462d975a2A764425d999d9E657f1d2F0781], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xf7bb5fad) [delegatecall]
+    │   │   │   │   ├─ [19088] AccessManagerAuthLib::canCall(synthetic-compliance-officer: [0xA8Def462d975a2A764425d999d9E657f1d2F0781], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xf7bb5fad) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] true, 0, false
+    │   │   │   │   └─ ← [Return] true, 0, false
+    │   │   │   └─ ← [Return] true, 0, false
+    │   │   ├─ [41911] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200])
+    │   │   │   ├─ [37006] TokenFreezeManagerV1::unfreezeToken(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200]) [delegatecall]
+    │   │   │   │   ├─ [0] endpoint-stub::sendToResourceId(0, 0x0000000000000000000000000000000000000000000000000000000000000003, 0xf5aeb43400000000000000000000000000000000000000000000000000000000000000208271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e0850000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000c8, 0x, 0x, 0x, BridgedTransferMetadata({ assetType: 0, id: 0, from: 0x0000000000000000000000000000000000000000, to: 0x0000000000000000000000000000000000000000, tokenAddress: 0x0000000000000000000000000000000000000000, amount: 0 }))
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   │   ├─ emit TokenFreezeStatusChanged(resourceId: 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, chainIds: [200], action: 0)
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   └─ ← [Return]
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [112555] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12] }), [], 0x)
+    │   ├─ [0] enygma1::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma1::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085
+    │   ├─ [0] enygma1::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 200
+    │   ├─ [17838] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   ├─ [12942] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   ├─ [7391] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   │   ├─ [2495] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   ├─ [0] enygma1::dvpValidateTransferInputs(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] })) [staticcall]
+    │   │   └─ ← [Return]
+    │   ├─ [0] verifier1::verifyProof([0, 0], [[0, 0], [0, 0]], [0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12]) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma1::dvpFinalisePendingTransactions(0)
+    │   │   └─ ← [Return]
+    │   ├─ [5444] QuestDepositRecorder::depositEnygma(1, 12)
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma1::dvpAddPendingTransaction(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }), 4)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma1::dvpSendEvents(ExtractedProofData({ k: 2, proofLength: 18, arrayHashSecrets: [0, 0], publicKeys: [0, 0], balances: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], commitments: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], nullifier: 0, blockNumber: 0, chainIds: [0, 0], messageTags: [0, 0] }), [], 0x)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma1::dvpSetLastblockNumPending(0)
+    │   │   └─ ← [Return]
+    │   ├─ emit DepositToDvpSuccessful(commitment: 12, enygmaContractAddress: enygma1: [0x8B4D23EC2787E5005677972e6570101738Ae558C])
+    │   └─ ← [Return] true
+    ├─ [2441] QuestDepositRecorder::deposits(1) [staticcall]
+    │   └─ ← [Return] 2
+    ├─ emit log_string(val: "ROLE: ordinary policy changes rejected; configured officer restriction/restoration executed")
+    └─ ← [Stop]
+
+[PASS] test_selectivePolicyChangesDepositEntryPoint() (gas: 1261759)
+Logs:
+  BASELINE: three native deposit entry calls reached recorder
+  RESTRICTION: B/X rejected; C/X and B/Y reached recorder
+  RESTORATION: B/X reached recorder again
+
+Traces:
+  [1297643] QuestPolicyDvPTest::test_selectivePolicyChangesDepositEntryPoint()
+    ├─ [129655] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1] }), [], 0x)
+    │   ├─ [0] enygma1::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma1::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085
+    │   ├─ [0] enygma1::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 200
+    │   ├─ [17838] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   ├─ [12942] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   ├─ [7391] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   │   ├─ [2495] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   ├─ [0] enygma1::dvpValidateTransferInputs(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] })) [staticcall]
+    │   │   └─ ← [Return]
+    │   ├─ [0] verifier1::verifyProof([0, 0], [[0, 0], [0, 0]], [0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma1::dvpFinalisePendingTransactions(0)
+    │   │   └─ ← [Return]
+    │   ├─ [22544] QuestDepositRecorder::depositEnygma(1, 1)
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma1::dvpAddPendingTransaction(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }), 4)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma1::dvpSendEvents(ExtractedProofData({ k: 2, proofLength: 18, arrayHashSecrets: [0, 0], publicKeys: [0, 0], balances: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], commitments: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], nullifier: 0, blockNumber: 0, chainIds: [0, 0], messageTags: [0, 0] }), [], 0x)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma1::dvpSetLastblockNumPending(0)
+    │   │   └─ ← [Return]
+    │   ├─ emit DepositToDvpSuccessful(commitment: 1, enygmaContractAddress: enygma1: [0x8B4D23EC2787E5005677972e6570101738Ae558C])
+    │   └─ ← [Return] true
+    ├─ [129655] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2] }), [], 0x)
+    │   ├─ [0] enygma2::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma2::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085
+    │   ├─ [0] enygma2::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 300
+    │   ├─ [17838] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [staticcall]
+    │   │   ├─ [12942] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [delegatecall]
+    │   │   │   ├─ [7391] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [staticcall]
+    │   │   │   │   ├─ [2495] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   ├─ [0] enygma2::dvpValidateTransferInputs(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] })) [staticcall]
+    │   │   └─ ← [Return]
+    │   ├─ [0] verifier2::verifyProof([0, 0], [[0, 0], [0, 0]], [0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma2::dvpFinalisePendingTransactions(0)
+    │   │   └─ ← [Return]
+    │   ├─ [22544] QuestDepositRecorder::depositEnygma(2, 2)
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma2::dvpAddPendingTransaction(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }), 4)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma2::dvpSendEvents(ExtractedProofData({ k: 2, proofLength: 18, arrayHashSecrets: [0, 0], publicKeys: [0, 0], balances: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], commitments: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], nullifier: 0, blockNumber: 0, chainIds: [0, 0], messageTags: [0, 0] }), [], 0x)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma2::dvpSetLastblockNumPending(0)
+    │   │   └─ ← [Return]
+    │   ├─ emit DepositToDvpSuccessful(commitment: 2, enygmaContractAddress: enygma2: [0x72beC8E04800418B987879330D1BF9314e4f3D15])
+    │   └─ ← [Return] true
+    ├─ [129655] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3] }), [], 0x)
+    │   ├─ [0] enygma3::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma3::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e
+    │   ├─ [0] enygma3::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 200
+    │   ├─ [17838] ERC1967Proxy::fallback(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [staticcall]
+    │   │   ├─ [12942] TokenRegistryV1::isTokenFrozenForParticipant(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [delegatecall]
+    │   │   │   ├─ [7391] ERC1967Proxy::fallback(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [staticcall]
+    │   │   │   │   ├─ [2495] TokenFreezeManagerV1::isTokenFrozenForParticipant(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   ├─ [0] enygma3::dvpValidateTransferInputs(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] })) [staticcall]
+    │   │   └─ ← [Return]
+    │   ├─ [0] verifier3::verifyProof([0, 0], [[0, 0], [0, 0]], [0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3]) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma3::dvpFinalisePendingTransactions(0)
+    │   │   └─ ← [Return]
+    │   ├─ [22544] QuestDepositRecorder::depositEnygma(3, 3)
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma3::dvpAddPendingTransaction(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }), 4)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma3::dvpSendEvents(ExtractedProofData({ k: 2, proofLength: 18, arrayHashSecrets: [0, 0], publicKeys: [0, 0], balances: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], commitments: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], nullifier: 0, blockNumber: 0, chainIds: [0, 0], messageTags: [0, 0] }), [], 0x)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma3::dvpSetLastblockNumPending(0)
+    │   │   └─ ← [Return]
+    │   ├─ emit DepositToDvpSuccessful(commitment: 3, enygmaContractAddress: enygma3: [0x73cBcbB4F4c102b79a332004C2bb330D6d1f7BFD])
+    │   └─ ← [Return] true
+    ├─ [2441] QuestDepositRecorder::deposits(1) [staticcall]
+    │   └─ ← [Return] 1
+    ├─ [2441] QuestDepositRecorder::deposits(2) [staticcall]
+    │   └─ ← [Return] 1
+    ├─ [2441] QuestDepositRecorder::deposits(3) [staticcall]
+    │   └─ ← [Return] 1
+    ├─ emit log_string(val: "BASELINE: three native deposit entry calls reached recorder")
+    ├─ [159954] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200])
+    │   ├─ [133053] TokenRegistryV1::freezeToken(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200]) [delegatecall]
+    │   │   ├─ [14616] ERC1967Proxy::fallback(QuestPolicyDvPTest: [0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xe08ac15e) [staticcall]
+    │   │   │   ├─ [9708] RaylsAccessManagerV1::canCall(QuestPolicyDvPTest: [0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xe08ac15e) [delegatecall]
+    │   │   │   │   ├─ [5732] AccessManagerAuthLib::canCall(QuestPolicyDvPTest: [0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xe08ac15e) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] true, 0, false
+    │   │   │   │   └─ ← [Return] true, 0, false
+    │   │   │   └─ ← [Return] true, 0, false
+    │   │   ├─ [106965] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200])
+    │   │   │   ├─ [102060] TokenFreezeManagerV1::freezeToken(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200]) [delegatecall]
+    │   │   │   │   ├─ [0] endpoint-stub::sendToResourceId(0, 0x0000000000000000000000000000000000000000000000000000000000000003, 0x9eb7b4eb00000000000000000000000000000000000000000000000000000000000000208271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e0850000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000c8, 0x, 0x, 0x, BridgedTransferMetadata({ assetType: 0, id: 0, from: 0x0000000000000000000000000000000000000000, to: 0x0000000000000000000000000000000000000000, tokenAddress: 0x0000000000000000000000000000000000000000, amount: 0 }))
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   │   ├─ emit TokenFreezeStatusChanged(resourceId: 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, chainIds: [200], action: 1)
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   └─ ← [Return]
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [25002] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   ├─ [20106] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   ├─ [14555] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   ├─ [9659] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   └─ ← [Return] true
+    │   │   └─ ← [Return] true
+    │   └─ ← [Return] true
+    ├─ [25486] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [staticcall]
+    │   ├─ [20590] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [delegatecall]
+    │   │   ├─ [15039] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [staticcall]
+    │   │   │   ├─ [10143] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [delegatecall]
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   └─ ← [Return] false
+    ├─ [20301] ERC1967Proxy::fallback(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [staticcall]
+    │   ├─ [15405] TokenRegistryV1::isTokenFrozenForParticipant(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [delegatecall]
+    │   │   ├─ [9854] ERC1967Proxy::fallback(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [staticcall]
+    │   │   │   ├─ [4958] TokenFreezeManagerV1::isTokenFrozenForParticipant(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [delegatecall]
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   └─ ← [Return] false
+    ├─ [0] VM::expectRevert(EnygmaDvpIntegration__TokenFrozen())
+    │   └─ ← [Return]
+    ├─ [69810] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4] }), [], 0x)
+    │   ├─ [0] enygma1::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma1::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085
+    │   ├─ [0] enygma1::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 200
+    │   ├─ [25002] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   ├─ [20106] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   ├─ [14555] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   │   ├─ [9659] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] true
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   └─ ← [Return] true
+    │   │   └─ ← [Return] true
+    │   └─ ← [Revert] EnygmaDvpIntegration__TokenFrozen()
+    ├─ [2441] QuestDepositRecorder::deposits(1) [staticcall]
+    │   └─ ← [Return] 1
+    ├─ [120203] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5] }), [], 0x)
+    │   ├─ [0] enygma2::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma2::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085
+    │   ├─ [0] enygma2::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 300
+    │   ├─ [25486] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [staticcall]
+    │   │   ├─ [20590] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [delegatecall]
+    │   │   │   ├─ [15039] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [staticcall]
+    │   │   │   │   ├─ [10143] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   ├─ [0] enygma2::dvpValidateTransferInputs(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] })) [staticcall]
+    │   │   └─ ← [Return]
+    │   ├─ [0] verifier2::verifyProof([0, 0], [[0, 0], [0, 0]], [0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5]) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma2::dvpFinalisePendingTransactions(0)
+    │   │   └─ ← [Return]
+    │   ├─ [5444] QuestDepositRecorder::depositEnygma(2, 5)
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma2::dvpAddPendingTransaction(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }), 4)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma2::dvpSendEvents(ExtractedProofData({ k: 2, proofLength: 18, arrayHashSecrets: [0, 0], publicKeys: [0, 0], balances: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], commitments: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], nullifier: 0, blockNumber: 0, chainIds: [0, 0], messageTags: [0, 0] }), [], 0x)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma2::dvpSetLastblockNumPending(0)
+    │   │   └─ ← [Return]
+    │   ├─ emit DepositToDvpSuccessful(commitment: 5, enygmaContractAddress: enygma2: [0x72beC8E04800418B987879330D1BF9314e4f3D15])
+    │   └─ ← [Return] true
+    ├─ [115018] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6] }), [], 0x)
+    │   ├─ [0] enygma3::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma3::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e
+    │   ├─ [0] enygma3::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 200
+    │   ├─ [20301] ERC1967Proxy::fallback(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [staticcall]
+    │   │   ├─ [15405] TokenRegistryV1::isTokenFrozenForParticipant(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [delegatecall]
+    │   │   │   ├─ [9854] ERC1967Proxy::fallback(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [staticcall]
+    │   │   │   │   ├─ [4958] TokenFreezeManagerV1::isTokenFrozenForParticipant(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   ├─ [0] enygma3::dvpValidateTransferInputs(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] })) [staticcall]
+    │   │   └─ ← [Return]
+    │   ├─ [0] verifier3::verifyProof([0, 0], [[0, 0], [0, 0]], [0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma3::dvpFinalisePendingTransactions(0)
+    │   │   └─ ← [Return]
+    │   ├─ [5444] QuestDepositRecorder::depositEnygma(3, 6)
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma3::dvpAddPendingTransaction(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }), 4)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma3::dvpSendEvents(ExtractedProofData({ k: 2, proofLength: 18, arrayHashSecrets: [0, 0], publicKeys: [0, 0], balances: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], commitments: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], nullifier: 0, blockNumber: 0, chainIds: [0, 0], messageTags: [0, 0] }), [], 0x)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma3::dvpSetLastblockNumPending(0)
+    │   │   └─ ← [Return]
+    │   ├─ emit DepositToDvpSuccessful(commitment: 6, enygmaContractAddress: enygma3: [0x73cBcbB4F4c102b79a332004C2bb330D6d1f7BFD])
+    │   └─ ← [Return] true
+    ├─ [2441] QuestDepositRecorder::deposits(2) [staticcall]
+    │   └─ ← [Return] 2
+    ├─ [2441] QuestDepositRecorder::deposits(3) [staticcall]
+    │   └─ ← [Return] 2
+    ├─ emit log_string(val: "RESTRICTION: B/X rejected; C/X and B/Y reached recorder")
+    ├─ [95424] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200])
+    │   ├─ [68523] TokenRegistryV1::unfreezeToken(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200]) [delegatecall]
+    │   │   ├─ [14616] ERC1967Proxy::fallback(QuestPolicyDvPTest: [0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xf7bb5fad) [staticcall]
+    │   │   │   ├─ [9708] RaylsAccessManagerV1::canCall(QuestPolicyDvPTest: [0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xf7bb5fad) [delegatecall]
+    │   │   │   │   ├─ [5732] AccessManagerAuthLib::canCall(QuestPolicyDvPTest: [0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xf7bb5fad) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] true, 0, false
+    │   │   │   │   └─ ← [Return] true, 0, false
+    │   │   │   └─ ← [Return] true, 0, false
+    │   │   ├─ [41911] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200])
+    │   │   │   ├─ [37006] TokenFreezeManagerV1::unfreezeToken(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200]) [delegatecall]
+    │   │   │   │   ├─ [0] endpoint-stub::sendToResourceId(0, 0x0000000000000000000000000000000000000000000000000000000000000003, 0xf5aeb43400000000000000000000000000000000000000000000000000000000000000208271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e0850000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000c8, 0x, 0x, 0x, BridgedTransferMetadata({ assetType: 0, id: 0, from: 0x0000000000000000000000000000000000000000, to: 0x0000000000000000000000000000000000000000, tokenAddress: 0x0000000000000000000000000000000000000000, amount: 0 }))
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   │   ├─ emit TokenFreezeStatusChanged(resourceId: 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, chainIds: [200], action: 0)
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   └─ ← [Return]
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [17838] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   ├─ [12942] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   ├─ [7391] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   ├─ [2495] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   └─ ← [Return] false
+    ├─ [112555] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7] }), [], 0x)
+    │   ├─ [0] enygma1::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma1::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085
+    │   ├─ [0] enygma1::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 200
+    │   ├─ [17838] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   ├─ [12942] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   ├─ [7391] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   │   ├─ [2495] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   ├─ [0] enygma1::dvpValidateTransferInputs(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] })) [staticcall]
+    │   │   └─ ← [Return]
+    │   ├─ [0] verifier1::verifyProof([0, 0], [[0, 0], [0, 0]], [0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7]) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma1::dvpFinalisePendingTransactions(0)
+    │   │   └─ ← [Return]
+    │   ├─ [5444] QuestDepositRecorder::depositEnygma(1, 7)
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma1::dvpAddPendingTransaction(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }), 4)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma1::dvpSendEvents(ExtractedProofData({ k: 2, proofLength: 18, arrayHashSecrets: [0, 0], publicKeys: [0, 0], balances: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], commitments: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], nullifier: 0, blockNumber: 0, chainIds: [0, 0], messageTags: [0, 0] }), [], 0x)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma1::dvpSetLastblockNumPending(0)
+    │   │   └─ ← [Return]
+    │   ├─ emit DepositToDvpSuccessful(commitment: 7, enygmaContractAddress: enygma1: [0x8B4D23EC2787E5005677972e6570101738Ae558C])
+    │   └─ ← [Return] true
+    ├─ [2441] QuestDepositRecorder::deposits(1) [staticcall]
+    │   └─ ← [Return] 2
+    ├─ emit log_string(val: "RESTORATION: B/X reached recorder again")
+    └─ ← [Stop]
+
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 4.11ms (2.22ms CPU time)
+
+Ran 1 test suite in 15.55ms (4.11ms CPU time): 2 tests passed, 0 failed, 0 skipped (2 total tests)

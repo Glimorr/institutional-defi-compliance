@@ -1,0 +1,303 @@
+No files changed, compilation skipped
+
+Ran 1 test for src/test/unit/enygma/QuestPolicyDvP.t.sol:QuestPolicyDvPTest
+[PASS] test_selectivePolicyChangesDepositEntryPoint() (gas: 1261695)
+Logs:
+  BASELINE: three native deposit entry calls reached recorder
+  RESTRICTION: B/X rejected; C/X and B/Y reached recorder
+  RESTORATION: B/X reached recorder again
+
+Traces:
+  [1297579] QuestPolicyDvPTest::test_selectivePolicyChangesDepositEntryPoint()
+    ├─ [129655] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1] }), [], 0x)
+    │   ├─ [0] enygma1::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma1::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085
+    │   ├─ [0] enygma1::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 200
+    │   ├─ [17838] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   ├─ [12942] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   ├─ [7391] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   │   ├─ [2495] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   ├─ [0] enygma1::dvpValidateTransferInputs(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] })) [staticcall]
+    │   │   └─ ← [Return]
+    │   ├─ [0] verifier1::verifyProof([0, 0], [[0, 0], [0, 0]], [0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma1::dvpFinalisePendingTransactions(0)
+    │   │   └─ ← [Return]
+    │   ├─ [22544] QuestDepositRecorder::depositEnygma(1, 1)
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma1::dvpAddPendingTransaction(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }), 4)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma1::dvpSendEvents(ExtractedProofData({ k: 2, proofLength: 18, arrayHashSecrets: [0, 0], publicKeys: [0, 0], balances: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], commitments: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], nullifier: 0, blockNumber: 0, chainIds: [0, 0], messageTags: [0, 0] }), [], 0x)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma1::dvpSetLastblockNumPending(0)
+    │   │   └─ ← [Return]
+    │   ├─ emit DepositToDvpSuccessful(commitment: 1, enygmaContractAddress: enygma1: [0x8B4D23EC2787E5005677972e6570101738Ae558C])
+    │   └─ ← [Return] true
+    ├─ [129655] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2] }), [], 0x)
+    │   ├─ [0] enygma2::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma2::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085
+    │   ├─ [0] enygma2::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 300
+    │   ├─ [17838] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [staticcall]
+    │   │   ├─ [12942] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [delegatecall]
+    │   │   │   ├─ [7391] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [staticcall]
+    │   │   │   │   ├─ [2495] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   ├─ [0] enygma2::dvpValidateTransferInputs(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] })) [staticcall]
+    │   │   └─ ← [Return]
+    │   ├─ [0] verifier2::verifyProof([0, 0], [[0, 0], [0, 0]], [0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma2::dvpFinalisePendingTransactions(0)
+    │   │   └─ ← [Return]
+    │   ├─ [22544] QuestDepositRecorder::depositEnygma(2, 2)
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma2::dvpAddPendingTransaction(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }), 4)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma2::dvpSendEvents(ExtractedProofData({ k: 2, proofLength: 18, arrayHashSecrets: [0, 0], publicKeys: [0, 0], balances: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], commitments: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], nullifier: 0, blockNumber: 0, chainIds: [0, 0], messageTags: [0, 0] }), [], 0x)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma2::dvpSetLastblockNumPending(0)
+    │   │   └─ ← [Return]
+    │   ├─ emit DepositToDvpSuccessful(commitment: 2, enygmaContractAddress: enygma2: [0x72beC8E04800418B987879330D1BF9314e4f3D15])
+    │   └─ ← [Return] true
+    ├─ [129655] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3] }), [], 0x)
+    │   ├─ [0] enygma3::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma3::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e
+    │   ├─ [0] enygma3::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 200
+    │   ├─ [17838] ERC1967Proxy::fallback(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [staticcall]
+    │   │   ├─ [12942] TokenRegistryV1::isTokenFrozenForParticipant(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [delegatecall]
+    │   │   │   ├─ [7391] ERC1967Proxy::fallback(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [staticcall]
+    │   │   │   │   ├─ [2495] TokenFreezeManagerV1::isTokenFrozenForParticipant(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   ├─ [0] enygma3::dvpValidateTransferInputs(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] })) [staticcall]
+    │   │   └─ ← [Return]
+    │   ├─ [0] verifier3::verifyProof([0, 0], [[0, 0], [0, 0]], [0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3]) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma3::dvpFinalisePendingTransactions(0)
+    │   │   └─ ← [Return]
+    │   ├─ [22544] QuestDepositRecorder::depositEnygma(3, 3)
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma3::dvpAddPendingTransaction(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }), 4)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma3::dvpSendEvents(ExtractedProofData({ k: 2, proofLength: 18, arrayHashSecrets: [0, 0], publicKeys: [0, 0], balances: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], commitments: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], nullifier: 0, blockNumber: 0, chainIds: [0, 0], messageTags: [0, 0] }), [], 0x)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma3::dvpSetLastblockNumPending(0)
+    │   │   └─ ← [Return]
+    │   ├─ emit DepositToDvpSuccessful(commitment: 3, enygmaContractAddress: enygma3: [0x73cBcbB4F4c102b79a332004C2bb330D6d1f7BFD])
+    │   └─ ← [Return] true
+    ├─ [2441] QuestDepositRecorder::deposits(1) [staticcall]
+    │   └─ ← [Return] 1
+    ├─ [2441] QuestDepositRecorder::deposits(2) [staticcall]
+    │   └─ ← [Return] 1
+    ├─ [2441] QuestDepositRecorder::deposits(3) [staticcall]
+    │   └─ ← [Return] 1
+    ├─ emit log_string(val: "BASELINE: three native deposit entry calls reached recorder")
+    ├─ [159954] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200])
+    │   ├─ [133053] TokenRegistryV1::freezeToken(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200]) [delegatecall]
+    │   │   ├─ [14616] ERC1967Proxy::fallback(QuestPolicyDvPTest: [0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xe08ac15e) [staticcall]
+    │   │   │   ├─ [9708] RaylsAccessManagerV1::canCall(QuestPolicyDvPTest: [0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xe08ac15e) [delegatecall]
+    │   │   │   │   ├─ [5732] AccessManagerAuthLib::canCall(QuestPolicyDvPTest: [0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xe08ac15e) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] true, 0, false
+    │   │   │   │   └─ ← [Return] true, 0, false
+    │   │   │   └─ ← [Return] true, 0, false
+    │   │   ├─ [106965] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200])
+    │   │   │   ├─ [102060] TokenFreezeManagerV1::freezeToken(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200]) [delegatecall]
+    │   │   │   │   ├─ [0] endpoint-stub::sendToResourceId(0, 0x0000000000000000000000000000000000000000000000000000000000000003, 0x9eb7b4eb00000000000000000000000000000000000000000000000000000000000000208271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e0850000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000c8, 0x, 0x, 0x, BridgedTransferMetadata({ assetType: 0, id: 0, from: 0x0000000000000000000000000000000000000000, to: 0x0000000000000000000000000000000000000000, tokenAddress: 0x0000000000000000000000000000000000000000, amount: 0 }))
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   │   ├─ emit TokenFreezeStatusChanged(resourceId: 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, chainIds: [200], action: 1)
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   └─ ← [Return]
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [25002] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   ├─ [20106] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   ├─ [14555] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   ├─ [9659] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   └─ ← [Return] true
+    │   │   └─ ← [Return] true
+    │   └─ ← [Return] true
+    ├─ [25486] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [staticcall]
+    │   ├─ [20590] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [delegatecall]
+    │   │   ├─ [15039] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [staticcall]
+    │   │   │   ├─ [10143] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [delegatecall]
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   └─ ← [Return] false
+    ├─ [20301] ERC1967Proxy::fallback(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [staticcall]
+    │   ├─ [15405] TokenRegistryV1::isTokenFrozenForParticipant(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [delegatecall]
+    │   │   ├─ [9854] ERC1967Proxy::fallback(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [staticcall]
+    │   │   │   ├─ [4958] TokenFreezeManagerV1::isTokenFrozenForParticipant(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [delegatecall]
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   └─ ← [Return] false
+    ├─ [0] VM::expectRevert(EnygmaDvpIntegration__TokenFrozen())
+    │   └─ ← [Return]
+    ├─ [69810] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4] }), [], 0x)
+    │   ├─ [0] enygma1::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma1::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085
+    │   ├─ [0] enygma1::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 200
+    │   ├─ [25002] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   ├─ [20106] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   ├─ [14555] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   │   ├─ [9659] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] true
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   └─ ← [Return] true
+    │   │   └─ ← [Return] true
+    │   └─ ← [Revert] EnygmaDvpIntegration__TokenFrozen()
+    ├─ [2441] QuestDepositRecorder::deposits(1) [staticcall]
+    │   └─ ← [Return] 1
+    ├─ [120203] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5] }), [], 0x)
+    │   ├─ [0] enygma2::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma2::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085
+    │   ├─ [0] enygma2::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 300
+    │   ├─ [25486] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [staticcall]
+    │   │   ├─ [20590] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [delegatecall]
+    │   │   │   ├─ [15039] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [staticcall]
+    │   │   │   │   ├─ [10143] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 300) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   ├─ [0] enygma2::dvpValidateTransferInputs(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] })) [staticcall]
+    │   │   └─ ← [Return]
+    │   ├─ [0] verifier2::verifyProof([0, 0], [[0, 0], [0, 0]], [0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5]) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma2::dvpFinalisePendingTransactions(0)
+    │   │   └─ ← [Return]
+    │   ├─ [5444] QuestDepositRecorder::depositEnygma(2, 5)
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma2::dvpAddPendingTransaction(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }), 4)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma2::dvpSendEvents(ExtractedProofData({ k: 2, proofLength: 18, arrayHashSecrets: [0, 0], publicKeys: [0, 0], balances: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], commitments: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], nullifier: 0, blockNumber: 0, chainIds: [0, 0], messageTags: [0, 0] }), [], 0x)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma2::dvpSetLastblockNumPending(0)
+    │   │   └─ ← [Return]
+    │   ├─ emit DepositToDvpSuccessful(commitment: 5, enygmaContractAddress: enygma2: [0x72beC8E04800418B987879330D1BF9314e4f3D15])
+    │   └─ ← [Return] true
+    ├─ [115018] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6] }), [], 0x)
+    │   ├─ [0] enygma3::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma3::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e
+    │   ├─ [0] enygma3::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 200
+    │   ├─ [20301] ERC1967Proxy::fallback(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [staticcall]
+    │   │   ├─ [15405] TokenRegistryV1::isTokenFrozenForParticipant(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [delegatecall]
+    │   │   │   ├─ [9854] ERC1967Proxy::fallback(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [staticcall]
+    │   │   │   │   ├─ [4958] TokenFreezeManagerV1::isTokenFrozenForParticipant(0xfae9ae2e8532b0165ce8d63e4ceea6dc78ca89888e1b11b34979301a065ec23e, 200) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   ├─ [0] enygma3::dvpValidateTransferInputs(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] })) [staticcall]
+    │   │   └─ ← [Return]
+    │   ├─ [0] verifier3::verifyProof([0, 0], [[0, 0], [0, 0]], [0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma3::dvpFinalisePendingTransactions(0)
+    │   │   └─ ← [Return]
+    │   ├─ [5444] QuestDepositRecorder::depositEnygma(3, 6)
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma3::dvpAddPendingTransaction(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }), 4)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma3::dvpSendEvents(ExtractedProofData({ k: 2, proofLength: 18, arrayHashSecrets: [0, 0], publicKeys: [0, 0], balances: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], commitments: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], nullifier: 0, blockNumber: 0, chainIds: [0, 0], messageTags: [0, 0] }), [], 0x)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma3::dvpSetLastblockNumPending(0)
+    │   │   └─ ← [Return]
+    │   ├─ emit DepositToDvpSuccessful(commitment: 6, enygmaContractAddress: enygma3: [0x73cBcbB4F4c102b79a332004C2bb330D6d1f7BFD])
+    │   └─ ← [Return] true
+    ├─ [2441] QuestDepositRecorder::deposits(2) [staticcall]
+    │   └─ ← [Return] 2
+    ├─ [2441] QuestDepositRecorder::deposits(3) [staticcall]
+    │   └─ ← [Return] 2
+    ├─ emit log_string(val: "RESTRICTION: B/X rejected; C/X and B/Y reached recorder")
+    ├─ [95424] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200])
+    │   ├─ [68523] TokenRegistryV1::unfreezeToken(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200]) [delegatecall]
+    │   │   ├─ [14616] ERC1967Proxy::fallback(QuestPolicyDvPTest: [0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xf7bb5fad) [staticcall]
+    │   │   │   ├─ [9708] RaylsAccessManagerV1::canCall(QuestPolicyDvPTest: [0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xf7bb5fad) [delegatecall]
+    │   │   │   │   ├─ [5732] AccessManagerAuthLib::canCall(QuestPolicyDvPTest: [0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496], ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9], 0xf7bb5fad) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] true, 0, false
+    │   │   │   │   └─ ← [Return] true, 0, false
+    │   │   │   └─ ← [Return] true, 0, false
+    │   │   ├─ [41911] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200])
+    │   │   │   ├─ [37006] TokenFreezeManagerV1::unfreezeToken(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, [200]) [delegatecall]
+    │   │   │   │   ├─ [0] endpoint-stub::sendToResourceId(0, 0x0000000000000000000000000000000000000000000000000000000000000003, 0xf5aeb43400000000000000000000000000000000000000000000000000000000000000208271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e0850000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000c8, 0x, 0x, 0x, BridgedTransferMetadata({ assetType: 0, id: 0, from: 0x0000000000000000000000000000000000000000, to: 0x0000000000000000000000000000000000000000, tokenAddress: 0x0000000000000000000000000000000000000000, amount: 0 }))
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   │   ├─ emit TokenFreezeStatusChanged(resourceId: 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, chainIds: [200], action: 0)
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   └─ ← [Return]
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [17838] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   ├─ [12942] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   ├─ [7391] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   ├─ [2495] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   └─ ← [Return] false
+    ├─ [112555] EnygmaDvpIntegration::depositToDvp(WithdrawOrDepositProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7] }), [], 0x)
+    │   ├─ [0] enygma1::tokenRegistryContract() [staticcall]
+    │   │   └─ ← [Return] ERC1967Proxy: [0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9]
+    │   ├─ [0] enygma1::resourceId() [staticcall]
+    │   │   └─ ← [Return] 0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085
+    │   ├─ [0] enygma1::ownerChainId() [staticcall]
+    │   │   └─ ← [Return] 200
+    │   ├─ [17838] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   ├─ [12942] TokenRegistryV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   ├─ [7391] ERC1967Proxy::fallback(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [staticcall]
+    │   │   │   │   ├─ [2495] TokenFreezeManagerV1::isTokenFrozenForParticipant(0x8271b4c5514b036bc70abc79316e64fb643b47cac2ad356cfbdcf5a09d46e085, 200) [delegatecall]
+    │   │   │   │   │   └─ ← [Return] false
+    │   │   │   │   └─ ← [Return] false
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return] false
+    │   ├─ [0] enygma1::dvpValidateTransferInputs(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] })) [staticcall]
+    │   │   └─ ← [Return]
+    │   ├─ [0] verifier1::verifyProof([0, 0], [[0, 0], [0, 0]], [0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7]) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma1::dvpFinalisePendingTransactions(0)
+    │   │   └─ ← [Return]
+    │   ├─ [5444] QuestDepositRecorder::depositEnygma(1, 7)
+    │   │   └─ ← [Return] true
+    │   ├─ [0] enygma1::dvpAddPendingTransaction(TransferProof({ pi_a: [0, 0], pi_b: [[0, 0], [0, 0]], pi_c: [0, 0], public_signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }), 4)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma1::dvpSendEvents(ExtractedProofData({ k: 2, proofLength: 18, arrayHashSecrets: [0, 0], publicKeys: [0, 0], balances: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], commitments: [Point({ c1: 0, c2: 0 }), Point({ c1: 0, c2: 0 })], nullifier: 0, blockNumber: 0, chainIds: [0, 0], messageTags: [0, 0] }), [], 0x)
+    │   │   └─ ← [Return]
+    │   ├─ [0] enygma1::dvpSetLastblockNumPending(0)
+    │   │   └─ ← [Return]
+    │   ├─ emit DepositToDvpSuccessful(commitment: 7, enygmaContractAddress: enygma1: [0x8B4D23EC2787E5005677972e6570101738Ae558C])
+    │   └─ ← [Return] true
+    ├─ [2441] QuestDepositRecorder::deposits(1) [staticcall]
+    │   └─ ← [Return] 2
+    ├─ emit log_string(val: "RESTORATION: B/X reached recorder again")
+    └─ ← [Stop]
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 3.42ms (957.00µs CPU time)
+
+Ran 1 test suite in 13.99ms (3.42ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)
