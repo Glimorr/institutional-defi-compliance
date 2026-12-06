@@ -14,6 +14,8 @@ d02992931d3b4995624fb8536e3b943dd96f4b185be482385acf18ba22e409ca  ./assets/favic
 c700224149f9248587ccb1e1482bb01c1c779076c8c593720838877ad9643347  ./assets/fonts/RethinkSans.ttf
 564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72  ./assets/fonts/SpaceGrotesk-OFL.txt
 acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72  ./assets/fonts/SpaceGrotesk.ttf
+7ec256777dbb7f4776e0b50c9093b0a6472008be4558ed15ccf9507d7c914ea7  ./assets/kinetic.css
+c7bceec5390c141fc6322714782c8be4bb57cd367bf75165a9817b03fc156eca  ./assets/kinetic.js
 a149b6970c97857f7d39cc4e24c231cc826a6ee073836b2bdacce431a4db45fd  ./assets/polygon.svg
 2d946cc55d16a0b87e346f7da04065e7e5875564bcd51680a222c48ba5bab252  ./assets/rail-world.js
 2dd41940458b9a41ea274ca9f314fa087fbe25c3be39a6e2dbafcc4009a8ba40  ./assets/rail.css
@@ -33,7 +35,7 @@ e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6  ./assets/three
 528fdc5e10363fab2e95deba940a01f3588a2ab954fd132ad820c964952e03b7  ./evidence/observed-results.json
 956d8b66ab88cc678b023ee873a8141418db66e9db868da63c66c02cafe5d424  ./evidence/run-1-excerpt.txt
 6c240caf363c2b5de635d51453d7e551481d45b3db7f8b00d5ca85f894963927  ./evidence/run-2-excerpt.txt
-85dca230d948d00ac7f2baff3e1ad433dd4ef79daf63a501476b322b887e8369  ./index.html
+02b513855cdeadd4aec09e0c030c3d6d29881b8726d2c5df4e41c9c4912f19e5  ./index.html
 5c8f598a026f63e7eb622142327a60911deea274a514bc3540276f1a6e5180d6  ./rebuild/CLAIMS.md
 3adfc55a815f121ebf34aff927bfbc12430309e7372ad0fbbb58db91a8ae783d  ./rebuild/EVIDENCE-SCOPE.md
 ce52c794282886adef0338b609df6fe795e8ad2acbb9a7b71cd0b8ada42329ba  ./rebuild/README.md
