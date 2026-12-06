@@ -1,0 +1,768 @@
+Compiling 122 files with Solc 0.8.24
+Solc 0.8.24 finished in 23.52s
+Compiler run successful with warnings:
+Warning (2319): This declaration shadows a builtin symbol.
+  --> src/test/unit/modules/MessageReceiver_AccessControl.t.sol:76:9:
+   |
+76 |         RaylsMessage memory msg;
+   |         ^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2319): This declaration shadows a builtin symbol.
+   --> src/test/unit/modules/MessageReceiver_AccessControl.t.sol:154:9:
+    |
+154 |         RaylsMessage memory msg;
+    |         ^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/ParticipantStorageReplica/ParticipantStorageReplicaV1.sol:55:32:
+   |
+55 |     function _authorizeUpgrade(address newImplementation) internal override {
+   |                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/privateHub/ResourceRegistry/ResourceRegistryV1.sol:88:32:
+   |
+88 |     function _authorizeUpgrade(address newImplementation) internal override {
+   |                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-Payments/DvpIntegrationCreator.sol:12:9:
+   |
+12 |         address _settingsContract
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/AbstractCoinVault.sol:92:17:
+   |
+92 |     constructor(address dvpAddress, address dvpTeleportAddress, address authority_) Merkle() {
+   |                 ^^^^^^^^^^^^^^^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:55:22:
+   |
+55 |         dvpSels[0] = this.initializeVault.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:56:22:
+   |
+56 |         dvpSels[1] = this.insertCommitmentsFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:57:22:
+   |
+57 |         dvpSels[2] = this.nullifyFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:58:22:
+   |
+58 |         dvpSels[3] = this.unlockFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:59:22:
+   |
+59 |         dvpSels[4] = this.lockCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:60:22:
+   |
+60 |         dvpSels[5] = this.unlockCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:61:22:
+   |
+61 |         dvpSels[6] = this.nullifyCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:62:22:
+   |
+62 |         dvpSels[7] = this.registerCoins.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:63:22:
+   |
+63 |         dvpSels[8] = this.addPendingProofReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:65:22:
+   |
+65 |         dvpSels[9] = this.deposit.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:66:23:
+   |
+66 |         dvpSels[10] = this.withdraw.selector;
+   |                       ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:67:23:
+   |
+67 |         dvpSels[11] = this.transfer.selector;
+   |                       ^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:44:9:
+   |
+44 |         uint256 treeDepth,
+   |         ^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:114:9:
+    |
+114 |         uint256[] memory params,
+    |         ^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:115:9:
+    |
+115 |         address recipient,
+    |         ^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:165:9:
+    |
+165 |         uint256[] memory params,
+    |         ^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:166:9:
+    |
+166 |         IDvp.ProofReceipt memory receipt
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:97:24:
+   |
+97 |         ownerSels[0] = this.addEnygmaDvpIntegrationAddress.selector;
+   |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:98:24:
+   |
+98 |         ownerSels[1] = this.initializeDvp.selector;
+   |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:99:24:
+   |
+99 |         ownerSels[2] = this.registerAssetGroup.selector;
+   |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:100:24:
+    |
+100 |         ownerSels[3] = this.registerSwapGroupPair.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:101:24:
+    |
+101 |         ownerSels[4] = this.registerExchangeGroupPair.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:102:24:
+    |
+102 |         ownerSels[5] = this.registerVault.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:103:24:
+    |
+103 |         ownerSels[6] = this.registerZkAuction.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:104:24:
+    |
+104 |         ownerSels[7] = this.registerAuditor.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:105:24:
+    |
+105 |         ownerSels[8] = this.unregisterAuditor.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:106:24:
+    |
+106 |         ownerSels[9] = this.registerBroker.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:107:25:
+    |
+107 |         ownerSels[10] = this.addTokenToGroup.selector;
+    |                         ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:108:25:
+    |
+108 |         ownerSels[11] = this.addVaultToGroup.selector;
+    |                         ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:112:25:
+    |
+112 |         enygmaSels[0] = this.depositEnygma.selector;
+    |                         ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:113:25:
+    |
+113 |         enygmaSels[1] = this.withdrawEnygma.selector;
+    |                         ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:114:25:
+    |
+114 |         enygmaSels[2] = this.mixFunds.selector;
+    |                         ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:118:24:
+    |
+118 |         vaultSels[0] = this.checkAndRegisterChallenge.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:119:24:
+    |
+119 |         vaultSels[1] = this.addTokenToGroup.selector;
+    |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:120:24:
+    |
+120 |         vaultSels[2] = this.addVaultToGroup.selector;
+    |                        ^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:83:9:
+   |
+83 |         address enygmaFactoryAddress,
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:84:9:
+   |
+84 |         address dvpErc721FactoryAddress,
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol:85:9:
+   |
+85 |         address dvpErc1155FactoryAddress,
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:75:22:
+   |
+75 |         dvpSels[0] = this.initializeVault.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:76:22:
+   |
+76 |         dvpSels[1] = this.insertCommitmentsFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:77:22:
+   |
+77 |         dvpSels[2] = this.nullifyFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:78:22:
+   |
+78 |         dvpSels[3] = this.unlockFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:79:22:
+   |
+79 |         dvpSels[4] = this.lockCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:80:22:
+   |
+80 |         dvpSels[5] = this.unlockCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:81:22:
+   |
+81 |         dvpSels[6] = this.nullifyCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:82:22:
+   |
+82 |         dvpSels[7] = this.registerCoins.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:83:22:
+   |
+83 |         dvpSels[8] = this.addPendingProofReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:84:22:
+   |
+84 |         dvpSels[9] = this.deposit.selector;
+   |                      ^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:67:9:
+   |
+67 |         uint256 treeDepth,
+   |         ^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-protocol/Enygma/Enygma-DVP/Erc1155CoinVault.sol:359:9:
+    |
+359 |         uint numberOfOutputs
+    |         ^^^^^^^^^^^^^^^^^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:63:22:
+   |
+63 |         dvpSels[0] = this.initializeVault.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:64:22:
+   |
+64 |         dvpSels[1] = this.insertCommitmentsFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:65:22:
+   |
+65 |         dvpSels[2] = this.nullifyFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:66:22:
+   |
+66 |         dvpSels[3] = this.unlockFromReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:67:22:
+   |
+67 |         dvpSels[4] = this.lockCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:68:22:
+   |
+68 |         dvpSels[5] = this.unlockCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:69:22:
+   |
+69 |         dvpSels[6] = this.nullifyCoin.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:70:22:
+   |
+70 |         dvpSels[7] = this.registerCoins.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:71:22:
+   |
+71 |         dvpSels[8] = this.addPendingProofReceipt.selector;
+   |                      ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:72:22:
+   |
+72 |         dvpSels[9] = this.deposit.selector;
+   |                      ^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/Enygma/Enygma-DVP/Erc721CoinVault.sol:55:9:
+   |
+55 |         uint256 treeDepth,
+   |         ^^^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to view
+    --> src/test/unit/access-control/AuthV3_BusinessRequirements.t.sol:1197:5:
+     |
+1197 |     function test_BR11_adminRole_isSelfAdministered() public {
+     |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/rayls-protocol/ParticipantStorageReplica/ParticipantStorageReplicaV1.sol:55:5:
+   |
+55 |     function _authorizeUpgrade(address newImplementation) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/privateHub/ParticipantStorage/ParticipantStorageV1.sol:48:5:
+   |
+48 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/privateHub/ResourceRegistry/ResourceRegistryV1.sol:88:5:
+   |
+88 |     function _authorizeUpgrade(address newImplementation) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/rayls-protocol/Enygma/Enygma-Payments/EnygmaDvpIntegration.sol:338:5:
+    |
+338 |     function _prepareAndVerify(
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to pure
+   --> src/rayls-protocol/Enygma/Enygma-DVP/EnygmaCoinVault.sol:164:5:
+    |
+164 |     function verifyOwnership(
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/privateHub/TokenRegistry/TokenRegistryV1.sol:68:5:
+   |
+68 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/privateHub/Teleport/TeleportV1.sol:114:5:
+    |
+114 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Enumeration.t.sol:33:5:
+   |
+33 |     uint64 constant ADMIN = 0;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:10:1:
+   |
+10 | uint64 constant ADMIN = 0;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Enumeration.t.sol:34:5:
+   |
+34 |     uint64 constant PUBLIC = 1;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:11:1:
+   |
+11 | uint64 constant PUBLIC = 1;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Enumeration.t.sol:35:5:
+   |
+35 |     uint64 constant TOKEN_OWNER = 2;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:12:1:
+   |
+12 | uint64 constant TOKEN_OWNER = 2;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Restricted.t.sol:43:5:
+   |
+43 |     uint64 constant ADMIN = 0;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:10:1:
+   |
+10 | uint64 constant ADMIN = 0;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Restricted.t.sol:44:5:
+   |
+44 |     uint64 constant PUBLIC = 1;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:11:1:
+   |
+11 | uint64 constant PUBLIC = 1;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Restricted.t.sol:45:5:
+   |
+45 |     uint64 constant TOKEN_OWNER = 2;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:12:1:
+   |
+12 | uint64 constant TOKEN_OWNER = 2;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+   --> src/test/unit/security/F19_GrantRole_Global_TokenOwner_CrossTokenMasterKey.t.sol:241:24:
+    |
+241 |         ownerSels[0] = this.mint.selector;
+    |                        ^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-protocol/Endpoint/EndpointV1.sol:631:32:
+    |
+631 |     function _authorizeUpgrade(address newImplementation) internal override {
+    |                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/privateHub/ParticipantStorage/modules/AuditManager/AuditManagerV1.sol:74:5:
+   |
+74 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/privateHub/ParticipantStorage/modules/ParticipantCore/ParticipantCoreV1.sol:61:5:
+   |
+61 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/rayls-protocol/RaylsMessageExecutor/RaylsMessageExecutorV1.sol:43:5:
+   |
+43 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/rayls-protocol/Endpoint/EndpointV1.sol:631:5:
+    |
+631 |     function _authorizeUpgrade(address newImplementation) internal override {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to pure
+  --> src/rayls-protocol/TokenRegistry/modules/TokenCore/PNTokenCoreLib.sol:40:5:
+   |
+40 |     function getTokenStandard(address tokenAddress) public view returns (SharedObjects.ErcStandard) {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (5740): Unreachable code.
+  --> src/rayls-node/rayls-privacy-node/RNReentrancyGuardV1.sol:52:9:
+   |
+52 |         _send_entered_state = _NOT_ENTERED;
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-node/rayls-privacy-node/RNMessageExecutorV1.sol:95:102:
+   |
+95 |  ... 32 messageId, uint256 fromChainId, address from) external virtual override onlyEnd ...
+   |                                         ^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> src/rayls-node/rayls-privacy-node/RNMessageExecutorV1.sol:170:32:
+    |
+170 |     function _authorizeUpgrade(address newImplementation) internal override {
+    |                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/rayls-node/rayls-privacy-node/RNMessageExecutorV1.sol:170:5:
+    |
+170 |     function _authorizeUpgrade(address newImplementation) internal override {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (9302): Return value of low-level calls not used.
+  --> src/test/unit/security/SEC003_ReentrancyGuard_Initialization.t.sol:70:13:
+   |
+70 |             callback.call(abi.encodeWithSignature("attack()"));
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (9302): Return value of low-level calls not used.
+  --> src/test/unit/security/SEC003_ReentrancyGuard_Initialization.t.sol:77:13:
+   |
+77 |             callback.call(abi.encodeWithSignature("attack()"));
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/rayls-protocol/PNCommunicator/PNCommunicatorV1.sol:32:32:
+   |
+32 |     function _authorizeUpgrade(address _newImplementation) virtual internal override {
+   |                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/rayls-node/rayls-privacy-node/RNUserGovernanceV1.sol:584:5:
+    |
+584 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Bitmap.t.sol:21:5:
+   |
+21 |     uint64 constant ADMIN = 0;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:10:1:
+   |
+10 | uint64 constant ADMIN = 0;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Bitmap.t.sol:22:5:
+   |
+22 |     uint64 constant PUBLIC = 1;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:11:1:
+   |
+11 | uint64 constant PUBLIC = 1;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_Bitmap.t.sol:23:5:
+   |
+23 |     uint64 constant TOKEN_OWNER = 2;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:12:1:
+   |
+12 | uint64 constant TOKEN_OWNER = 2;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/test/unit/access-control/RaylsAccessManagerV1_Bitmap.t.sol:309:5:
+    |
+309 |     function test_unmappedSelector_onlyAdminCanCall() public {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> src/test/unit/access-control/RaylsAccessManagerV1_Bitmap.t.sol:349:5:
+    |
+349 |     function test_roleIds_startAt3() public {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to pure
+   --> src/rayls-node/rayls-privacy-node/RNContractFactoryV1.sol:312:5:
+    |
+312 |     function _isRaylsToken(address token) internal view returns (bool supported) {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1.t.sol:31:5:
+   |
+31 |     uint64 constant ADMIN = 0;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:10:1:
+   |
+10 | uint64 constant ADMIN = 0;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1.t.sol:32:5:
+   |
+32 |     uint64 constant PUBLIC = 1;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:11:1:
+   |
+11 | uint64 constant PUBLIC = 1;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:86:5:
+   |
+86 |     uint64 constant ADMIN = 0;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:10:1:
+   |
+10 | uint64 constant ADMIN = 0;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:87:5:
+   |
+87 |     uint64 constant PUBLIC = 1;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:11:1:
+   |
+11 | uint64 constant PUBLIC = 1;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:88:5:
+   |
+88 |     uint64 constant TOKEN_OWNER = 2;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+  --> src/privateHub/AccessControl/AccessManagerTypes.sol:12:1:
+   |
+12 | uint64 constant TOKEN_OWNER = 2;
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:16:24:
+   |
+16 |         ownerSels[0] = this.mint.selector;
+   |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:17:24:
+   |
+17 |         ownerSels[1] = this.burn.selector;
+   |                        ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:19:26:
+   |
+19 |         relayerSels[0] = this.crossMint.selector;
+   |                          ^^^^
+
+Warning (5805): "this" used in constructor. Note that external functions of a contract cannot be called while it is being constructed.
+  --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:34:24:
+   |
+34 |         ownerSels[0] = this.doSomething.selector;
+   |                        ^^^^
+
+Warning (2072): Unused local variable.
+   --> src/test/unit/access-control/RaylsAccessManagerV1_TargetScoped.t.sol:426:9:
+    |
+426 |         MockSelfRegisteringToken tokenA = new MockSelfRegisteringToken(address(manager), deployer);
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/privateHub/ParticipantStorage/modules/EnygmaManager/EnygmaManagerV1.sol:54:5:
+   |
+54 |     function _authorizeUpgrade(address /*newImplementation*/) internal override {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> src/test/unit/access-control/EndpointV1_SendGating_AuthV3.t.sol:25:5:
+   |
+25 |     function sendBatch(DestinationPayloadRequest[] calldata) external override restricted returns (bytes32) { return 0; }
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+
+Ran 1 test for src/test/unit/enygma/QuestPolicyDvP.t.sol:QuestPolicyDvPTest
+[PASS] test_selectivePolicyChangesDepositEntryPoint() (gas: 1261695)
+Logs:
+  BASELINE: three native deposit entry calls reached recorder
+  RESTRICTION: B/X rejected; C/X and B/Y reached recorder
+  RESTORATION: B/X reached recorder again
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 3.57ms (903.10µs CPU time)
+
+Ran 1 test suite in 13.91ms (3.57ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)

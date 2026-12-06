@@ -1,0 +1,9 @@
+{"node":"C","label":"ordinary C to A","hash":"0xadb9fd32315ef709019ed623629d2c4eee85ee7dae7874f71d74c7abb117aacd","status":"0x1","block":"0xd27","pass":true}
+{"node":"A","label":"ordinary C to A","hash":"0x2551aa88fdcf28b481bda9d6f4c511a62693b11022289ba3ab0214cf92eb3fdf","status":"0x1","block":"0xd1a","pass":true}
+{"node":"B","label":"ordinary B to A","hash":"0x5f06c80f077c87ed18597fe2c6f70cdcad97d517419613b93b1fba390c706a05","status":"0x1","block":"0xd1c","pass":true}
+{"node":"A","label":"ordinary B to A","hash":"0x733fc19ed2ae17c30a34a5c404126ab4ebc500189c5d22fd0e3880bd4052668c","status":"0x1","block":"0xd2a","pass":true}
+{"node":"A","label":"ordinary A to C","hash":"0x809fe7462e2ffcddaa5931696c4e4b3bd77a2996321de0a20417c040b1e77f24","status":"0x1","block":"0xd2e","pass":true}
+{"node":"C","label":"ordinary A to C","hash":"0x2c702ed3376422d0df2f937cdb2c12ad4a5125a6b3b302bfd0e405412d7f94b1","status":"0x1","block":"0xd52","pass":true}
+{"node":"A","label":"ordinary A to B","hash":"0x37d90e7afc391250c48396c88f4c2fca3dcd3efd3a4cd6335ed2c1d80f7e9ad0","status":"0x1","block":"0xd3c","pass":true}
+{"node":"B","label":"ordinary A to B","hash":"0x2870d0430593a08eedff420744186c550df9d4cd90bf14c91b0fd73cdf26d35c","status":"0x1","block":"0xd3f","pass":true}
+{"summary":true,"unique":8,"ok":8,"failed":0}

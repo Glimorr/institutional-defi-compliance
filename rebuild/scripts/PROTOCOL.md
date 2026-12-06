@@ -1,0 +1,6 @@
+# Native Private Network study (pre-execution protocol)
+Environment: isolated CLI demo, three fresh Sovereign chains, local Besu Hub and local public-chain simulator. No external chain writes. Record image digests and exact deployed contract versions separately from pinned Foundry source.
+
+Hypothesis: an operator's participant-specific restriction for token X on B is propagated to all nodes, prevents the tested B/X transfer and DvP entry, while C/X and B/Y transfer normally; authorized restoration permits B/X again. Native synthetic tokens only. Every successful transfer must have a source receipt, destination balance increase and conservation across measured participant balances. Record destination mint receipts where available. A reverted static call is not a mined transaction. Freeze propagation is measured, not assumed. Stop and privately investigate unexpected outcomes. Do not publish suspected issues without moderator clearance. No claim of regulatory approval, production performance or actual institutional adoption.
+
+The first run uses one synthetic address on separate chains. A full DvP settlement, cancellation, recovery and authorized audit comparison remain distinct subsequent scenarios; the present script does not claim them.

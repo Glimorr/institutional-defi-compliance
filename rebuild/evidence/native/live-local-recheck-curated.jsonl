@@ -1,0 +1,87 @@
+{"node": "B", "label": "mined B/X transfer denial", "hash": "0x0d8dd1cac253e713acb844e9389457cff22762b17ecff524741e13e59f7827d0", "status": "0x0", "block": "0x759", "pass": true}
+{"node": "B", "label": "mined B/X DvP denial", "hash": "0xb36cd7fc169c3c1db688bd33c19477aba437af667ae60e7d3dbce1a05e257593", "status": "0x0", "block": "0x761", "pass": true}
+{"node": "A", "label": "unaffected C/X matched direction", "hash": "0xf2093fb0e672677e2fd0c8e4e27042141f239974180ae540a8a77ad2614606c8", "status": "0x1", "block": "0x773", "pass": true}
+{"node": "C", "label": "unaffected C/X matched direction", "hash": "0x101481291b2000e47190c2ab13598ed3af5bbb746c124298b1a88e6e6bbb1b73", "status": "0x1", "block": "0x781", "pass": true}
+{"node": "A", "label": "unaffected B/Y matched direction", "hash": "0x3bf04bdc90da35f7a5908e4118a7d1b834274fb8ff84eb03c7a6e4839dbbe643", "status": "0x1", "block": "0x780", "pass": true}
+{"node": "B", "label": "unaffected B/Y matched direction", "hash": "0x6cff1bc5af8b8572b9733bedb130141c3c14d4c8bd03ddf3f7060267915f7f9f", "status": "0x1", "block": "0x780", "pass": true}
+{"node": "H", "label": "restore X for B", "hash": "0xffdd1e71e7f34ba0321c4a0f9387f6962e02983dee5114c3d4ec562e1ae157ad", "status": "0x1", "block": "0x45a", "pass": true}
+{"node": "A", "label": "restored B/X matched direction", "hash": "0x2f2211c6d4bf82ec80cda48a3634d4454be96cd429d5e93e99f3e8e65c5543e0", "status": "0x1", "block": "0x799", "pass": true}
+{"node": "B", "label": "restored B/X matched direction", "hash": "0x487f8a7f2f5757cfaa5c2cd14b4148afdcff28a5d4ab8e522e231e9627b009f8", "status": "0x1", "block": "0x798", "pass": true}
+{"node": "H", "label": "deposit proof", "hash": "0xe68b3d47d25c52515e8d47f876a17b9682b64eba183d3d6f6ffed3633cc40520", "status": "0x1", "block": "0x4c6", "pass": true}
+{"node": "A", "label": "withdraw 10 from DvP", "hash": "0x9a0feaa0b8ca20afd679f13cad8324028d01140d05f55af9d02b4dbb6f0de34c", "status": "0x1", "block": "0x930", "pass": true}
+{"node": "H", "label": "withdrawal proof", "hash": "0x797441b1371adfb494dd246030b4e9f16181c4627f40170da88618920ac210f2", "status": "0x1", "block": "0x558", "pass": true}
+{"node": "A", "label": "returned tokens", "hash": "0xd71ee6b28dd09af25d6fd8437c8cc1b491114a8bb020aa5af46e22ec8994b46a", "status": "0x1", "block": "0x93f", "pass": true}
+{"node": "A", "label": "deposit 10 to DvP", "hash": "0x2919bb1ea9be62db3195f7b2df22e2f27feb58c00b1caf15c44f9ae9e6362033", "status": "0x1", "block": "0x83b", "pass": true}
+{"node": "B", "label": "NFT deployment", "hash": "0x35f765f466d8d4d33c07cdd32f254c0d29eaaccc3b63903551c7648c5f8a0bf4", "status": "0x1", "block": "0xa37", "pass": true}
+{"node": "B", "label": "NFT register", "hash": "0x61f87af399deb0f08c0ff9b3e950679c6cbda3d8232abcdb4a9efc8f839080cc", "status": "0x1", "block": "0xa40", "pass": true}
+{"node": "B", "label": "NFT authorize", "hash": "0xe3e86431c2b7a10adbd263fa6a168d729b09fb797cb550ca1820266c848b8ca4", "status": "0x1", "block": "0xa47", "pass": true}
+{"node": "B", "label": "NFT submit to Hub", "hash": "0xf06455d4d2c0dee0777f62eee068d0a5df19247812a13d30a2e946e4cfe24709", "status": "0x1", "block": "0xa4f", "pass": true}
+{"node": "H", "label": "NFT approve", "hash": "0xbff6d09cb13665f61c0856b22b5c08b891e61564a53e48a5bf1305da4187cc55", "status": "0x1", "block": "0x5fd", "pass": true}
+{"node": "A", "label": "fund swap with 7 X", "hash": "0x55550cc4eec73cbd25c8c44334b59b737689a28199637321c0b3f5b04c8a4727", "status": "0x1", "block": "0xa62", "pass": true}
+{"node": "H", "label": "existing cash deposit", "hash": "0x49ff961dfee975ec0861850d332a6d355ff2c5ff67365c9093137a2cc35a8194", "status": "0x1", "block": "0x606", "pass": true}
+{"node": "B", "label": "mint NFT 101", "hash": "0xaa2f946eaa815ba7e10aca11069aa7f28ced2109f7989e853c01bc3989a7ed30", "status": "0x1", "block": "0xa6c", "pass": true}
+{"node": "B", "label": "lock NFT 101 in DvP", "hash": "0x6bd2ab4a0e5b397350707be3446ca6d726bf4dcdee12193fd86266021e571ea2", "status": "0x1", "block": "0xa72", "pass": true}
+{"node": "A", "label": "W1REPX deploy", "hash": "0xfba8ae88d26e876c0913ba8bb30d0459ffc082bf039878328dd5462ad6fcec16", "status": "0x1", "block": "0xea6", "pass": true}
+{"node": "A", "label": "W1REPX register", "hash": "0x43707e113a9214b7f6dbca9bf46f716a7d705863c96569b861c4afbda92ba25c", "status": "0x1", "block": "0xeac", "pass": true}
+{"node": "A", "label": "W1REPX authorize", "hash": "0x67d3f5a9f0346b5e12297e7d57e99f1d1d76da63ef2a0fa02a6e9806070a2414", "status": "0x1", "block": "0xeb3", "pass": true}
+{"node": "A", "label": "W1REPX submit", "hash": "0xb52325675781331c7512786683e5c0f7d004d6edb3a8f9eaa8565e48edb3784a", "status": "0x1", "block": "0xeba", "pass": true}
+{"node": "H", "label": "W1REPX approve", "hash": "0xb45b8db312c15afee4561d209c3cd78d48b6aade388a0c89a5cbd9cdf08ba44e", "status": "0x1", "block": "0x896", "pass": true}
+{"node": "A", "label": "W1REPX mint", "hash": "0x2378014941ec7de95f1d348cc00d4029e7df555c06bb5571668d9e6dc82295af", "status": "0x1", "block": "0xed0", "pass": true}
+{"node": "A", "label": "W1REPY deploy", "hash": "0xe8bbafd8a4b401892b2212d86ae82486e20ea8a24f7bf047d3cf8e78454bde1b", "status": "0x1", "block": "0xed6", "pass": true}
+{"node": "A", "label": "W1REPY register", "hash": "0x2838ee8ef156a7d0f4acb228faf7790ac055d25f43519abbb996af1cce3d4c5f", "status": "0x1", "block": "0xede", "pass": true}
+{"node": "A", "label": "W1REPY authorize", "hash": "0x8ab1ac49e41c4230dc5fde5fce159608e4bf94dd827045ddb3c3ecd0a450e7c9", "status": "0x1", "block": "0xee7", "pass": true}
+{"node": "A", "label": "W1REPY submit", "hash": "0xeb1692e35e2d2bf243cb77f76666c84300d7dcb668e296a072aeb27b1e5df0ad", "status": "0x1", "block": "0xeee", "pass": true}
+{"node": "H", "label": "W1REPY approve", "hash": "0xc39528387252ca29f3058b5c2b76eaf012c2a4b4fb2c83d69d641799990be690", "status": "0x1", "block": "0x8b5", "pass": true}
+{"node": "A", "label": "W1REPY mint", "hash": "0x55e865619715824660d5ffe11111d0f21aac764e5077b870c53328fe179caf35", "status": "0x1", "block": "0xf03", "pass": true}
+{"node": "A", "label": "fresh baseline X A to B", "hash": "0x4a8a30d93df6900b4d8e38c8e9c390ca9a069fe4475ca2a2da9279d45f7d0843", "status": "0x1", "block": "0xf0b", "pass": true}
+{"node": "B", "label": "fresh baseline X A to B", "hash": "0x9137632473f40f5fc33eb137545824034dc1063605300374385ee879398cc377", "status": "0x1", "block": "0xf19", "pass": true}
+{"node": "A", "label": "fresh baseline X A to C", "hash": "0x9f0d06f0f433c78a1765eecd98d624f4978c8f0b7ca0d3aa8c8016361c3f2d36", "status": "0x1", "block": "0xf22", "pass": true}
+{"node": "C", "label": "fresh baseline X A to C", "hash": "0xec8a2c03bfb89f783870f90cd9f44f044563e4b74568f6f5f66ca63c5f54a0aa", "status": "0x1", "block": "0xf3a", "pass": true}
+{"node": "A", "label": "fresh baseline Y A to B", "hash": "0x559245bdfee411eb65dff425cf43ac9ff8bb91fa4377a67e4c7e1a8b813b5027", "status": "0x1", "block": "0xf30", "pass": true}
+{"node": "B", "label": "fresh baseline Y A to B", "hash": "0x01d87a4c8c0373f401c6c235949f399cea99eeddf4ce45bac2aeba839d3fa1c3", "status": "0x1", "block": "0xf35", "pass": true}
+{"node": "H", "label": "fresh freeze X/B", "hash": "0xa8fe7f21ba33fc6ca319ac6e41ed98241741a155541ff17c4310d2a657e97681", "status": "0x1", "block": "0x8db", "pass": true}
+{"node": "B", "label": "fresh B/X outgoing", "hash": "0x872b94016d14df760bd264aa9d8cda67da5ff3f498bfeaecd3f984b8cc8af446", "status": "0x0", "block": "0xf40", "pass": true}
+{"node": "B", "label": "fresh B/X DvP", "hash": "0x1f2277755e747e04ba36e2674b89918bdd867873ef4bd2ee3f7cb98fb3fd9485", "status": "0x0", "block": "0xf47", "pass": true}
+{"node": "A", "label": "fresh unaffected X/C", "hash": "0xecdeef24a25e2efaef96ace561945b5dcb4a8155feb559a2fb439faf41556fb0", "status": "0x1", "block": "0xf55", "pass": true}
+{"node": "C", "label": "fresh unaffected X/C", "hash": "0x6c4cd9f4c3d5abbc4ff4cc48028009bfe77bf084790d428379e944b44fb83337", "status": "0x1", "block": "0xf6e", "pass": true}
+{"node": "A", "label": "fresh unaffected Y/B", "hash": "0x53378b10e131f5335dc84c9985545de2d29a7d7ffcbfa1e19ae7db6a2fa14c7d", "status": "0x1", "block": "0xf62", "pass": true}
+{"node": "B", "label": "fresh unaffected Y/B", "hash": "0x984d9686ef70a574940d135a5bea0bab8ae1b12316221e733a8f5420f25f597d", "status": "0x1", "block": "0xf69", "pass": true}
+{"node": "H", "label": "fresh restore X/B", "hash": "0xc74b7ce4bcbc38d0151fb882627c59694aacdc1b1e9a860a596755e8f89717f5", "status": "0x1", "block": "0x8fa", "pass": true}
+{"node": "A", "label": "fresh restored X/B", "hash": "0x9678dbfd2aecb223e8f23a5f89f065da7abb322e9814c467b70a75f344c67451", "status": "0x1", "block": "0xf7c", "pass": true}
+{"node": "B", "label": "fresh restored X/B", "hash": "0xcdc43db835a8c7f529378d40f493bb49d99de5892599ba6b0e0a5c9d4b8dbe78", "status": "0x1", "block": "0xf84", "pass": true}
+{"node": "A", "label": "W1R2X deploy", "hash": "0x6f1c31254fd374db091280cc26c9ece68d22b2cf037a0df661cbc1a13792893c", "status": "0x1", "block": "0x1f5", "pass": true}
+{"node": "A", "label": "W1R2X register", "hash": "0x6c872b7bcd6c6a6e749b42e6a5699b14e1a8b1482ef33218fa4e843885bef826", "status": "0x1", "block": "0x1f9", "pass": true}
+{"node": "A", "label": "W1R2X authorize", "hash": "0x2a950e78097d53b05f80fbfa2dac47de8ff8cef89e15b3da2a6165b0b1c10fe6", "status": "0x1", "block": "0x201", "pass": true}
+{"node": "A", "label": "W1R2X submit", "hash": "0xe80f63d8767b136c23328423fd18d598e5446fb987e8880a16fec0d9ab48fc51", "status": "0x1", "block": "0x208", "pass": true}
+{"node": "H", "label": "W1R2X approve", "hash": "0x2b30443cb96be4f673e7f66cdf2bfb1168e27e7691edbc9bb0af7b506f9ec925", "status": "0x1", "block": "0x185", "pass": true}
+{"node": "A", "label": "W1R2X mint", "hash": "0x6a3b5abdd6d7f894b9be30b50ccae159e33dd9b16c82306a302fca7c2b2e520c", "status": "0x1", "block": "0x313", "pass": true}
+{"node": "A", "label": "W1R2Y deploy", "hash": "0x533ee8cbf3d609d5c64c0e33ef714f31075dde59135ceb3587428d9371c9b1d6", "status": "0x1", "block": "0x31b", "pass": true}
+{"node": "A", "label": "W1R2Y register", "hash": "0x8014b46bc6f34e8f01855ac26d05dc66d8de9927a6c3786ba3788b259a7f29d4", "status": "0x1", "block": "0x324", "pass": true}
+{"node": "A", "label": "W1R2Y authorize", "hash": "0x65a11ba489db6cb414d2223b1e21475a657b9024efdeab83630f3edceec09b92", "status": "0x1", "block": "0x32a", "pass": true}
+{"node": "A", "label": "W1R2Y submit", "hash": "0xb518694487e74cfb094d56e2167ca11791a6a45c3b91cd1c36028d396a9e2c8c", "status": "0x1", "block": "0x32f", "pass": true}
+{"node": "H", "label": "W1R2Y approve", "hash": "0x5824cb80eaa10202508c670d51af2f0b243216c0e12cd1d51198e268e877b7ac", "status": "0x1", "block": "0x1db", "pass": true}
+{"node": "A", "label": "W1R2Y mint", "hash": "0x7d3fd7f61565c35ea5bacac61faa393e119065cacf4ec7983bcf02739ab92b42", "status": "0x1", "block": "0x345", "pass": true}
+{"node": "A", "label": "baseline X A to B", "hash": "0xcd8ab184247001080c8fd11bf1abdc04f563d7c400754378f722406df69bd5b1", "status": "0x1", "block": "0x34d", "pass": true}
+{"node": "B", "label": "baseline X A to B", "hash": "0x1ad7d2280f319c646cb78f8635bd06c8abe82a13b5127a2afba683a47663545d", "status": "0x1", "block": "0x35b", "pass": true}
+{"node": "A", "label": "baseline X A to C", "hash": "0x2361c1bbd9c1aa0bb49b6542060b3959d983d03c94f348feb1104af6db1fe769", "status": "0x1", "block": "0x361", "pass": true}
+{"node": "C", "label": "baseline X A to C", "hash": "0x68b244fc22625d78bd53a2c99293200b011b7b355e8b8a821c7784030f08e3f5", "status": "0x1", "block": "0x36a", "pass": true}
+{"node": "A", "label": "baseline Y A to B", "hash": "0x6699ff1d7b4893772a8fadc4c5a4dc02f876dd7fc297ef656f7cc000807731f0", "status": "0x1", "block": "0x371", "pass": true}
+{"node": "B", "label": "baseline Y A to B", "hash": "0xbb98002591ac66ff914c1c3725c59c30d15520ea52a73c23e6868305758829fb", "status": "0x1", "block": "0x37d", "pass": true}
+{"node": "H", "label": "restrict X for B", "hash": "0x957d42257ddf5da85341f153321587481b35c9bcf404199ff424cbbdcb131507", "status": "0x1", "block": "0x201", "pass": true}
+{"node": "H", "label": "existing NFT deposit", "hash": "0x433e6553f14efb7d8fa9d379d8cd8c3e92ed2d1ca2ede6033400dc0e49acb940", "status": "0x1", "block": "0x60e", "pass": true}
+{"node": "B", "label": "seller swap request", "hash": "0xc995c9821d7f5457ab33ee1f608707299161c8bfc3224180afe48b34f20d394e", "status": "0x1", "block": "0xc78", "pass": true}
+{"node": "H", "label": "swap initiated", "hash": "0x5f93e74b7d230691f0c3beb59578424d2d5cdbdc54b22396ddb5335a3cd49bfe", "status": "0x1", "block": "0x73e", "pass": true}
+{"node": "A", "label": "buyer swap request", "hash": "0xa81555e4fb93044a1d6ba99cd1b2d3706e2e098c99703aa5aa9d143f005681a0", "status": "0x1", "block": "0xc86", "pass": true}
+{"node": "H", "label": "atomic Hub swap completion", "hash": "0x03490323e99f551f9431897b45c921c912e6ced96e5d0999a369e18dd87accbf", "status": "0x1", "block": "0x743", "pass": true}
+{"node": "A", "label": "buyer NFT withdrawal", "hash": "0x7bb09128fe11f03731dff219e95c41f9a83e9db74979d3b618006e3c7d499cd1", "status": "0x1", "block": "0xc97", "pass": true}
+{"node": "B", "label": "seller withdraw 7 X", "hash": "0xb4bc628ed8839bea52bab7d746a5aba58bae2a1a4047b5d954ecf5b6cd0464f3", "status": "0x1", "block": "0xc9b", "pass": true}
+{"node": "H", "label": "seller withdrawal proof", "hash": "0x5d53b153082bffa5a3ea84698a74ebc8d478ec80c8ebc9c24f6b350e1ec6ee25", "status": "0x1", "block": "0x758", "pass": true}
+{"node": "B", "label": "mint NFT 102", "hash": "0x7e88b86ae65ec31f08a1e577b6956f91611ba13cf15a01832d3dbcf306443cd9", "status": "0x1", "block": "0xcab", "pass": true}
+{"node": "B", "label": "deposit NFT 102", "hash": "0x24bbccb3efa6d2410c4122852d3cc09f91598fc13c51ca3e47147503db113808", "status": "0x1", "block": "0xcb3", "pass": true}
+{"node": "H", "label": "NFT 102 deposit commitment", "hash": "0x35e360551a32f25be70120c67aaf0016de8e84f78a18a95d5b9ba3398ff9fd03", "status": "0x1", "block": "0x764", "pass": true}
+{"node": "B", "label": "offer NFT 102 for 3 X", "hash": "0x125459085408228281051e177924a856e57086260f23f9ce191483b98cba311d", "status": "0x1", "block": "0xcbc", "pass": true}
+{"node": "H", "label": "cancellation offer initiated", "hash": "0xc0357ad5f026d902a3b33a4a0d96b2f675eccbbe2a44617f7b3f547c90fa7a46", "status": "0x1", "block": "0x766", "pass": true}
+{"node": "B", "label": "cancel unmatched NFT 102 offer", "hash": "0x03bcdd60d2cd5fd4d817f45567f693089adccbbafdff9af3396a8c10581a06f4", "status": "0x1", "block": "0xcc4", "pass": true}
+{"node": "H", "label": "Hub cancellation", "hash": "0x0abc53dabcf4d97539a987e2d94a6a1a850c1b2509a80a5782c79b15802127f5", "status": "0x1", "block": "0x76b", "pass": true}
+{"node": "B", "label": "withdraw NFT 102 after cancellation", "hash": "0xa1d1fbf899b627b6827593236976f7dceefb8acd5c408f16b5715f674dc037c7", "status": "0x1", "block": "0xcca", "pass": true}
+{"summary": true, "unique": 86, "ok": 86, "failed": 0, "scope": "curated subset of original archived recheck; private diagnostic records withheld"}

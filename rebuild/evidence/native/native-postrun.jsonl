@@ -1,0 +1,6 @@
+{"utc":"2026-12-06T00:12:06.410Z","kind":"network","node":"H","chainId":"1337","host":"private-hub","registry":"0xc0F115A19107322cFBf1cDBC7ea011C19EbDB4F8"}
+{"utc":"2026-12-06T00:12:06.444Z","kind":"network","node":"A","chainId":"12345","host":"pl-a","registry":"0x8f86403A4DE0BB5791fa46B8e795C547942fE4Cf"}
+{"utc":"2026-12-06T00:12:06.479Z","kind":"network","node":"B","chainId":"12346","host":"pl-b","registry":"0x8f86403A4DE0BB5791fa46B8e795C547942fE4Cf"}
+{"utc":"2026-12-06T00:12:06.513Z","kind":"network","node":"C","chainId":"12347","host":"pl-c","registry":"0x8f86403A4DE0BB5791fa46B8e795C547942fE4Cf"}
+{"utc":"2026-12-06T00:12:06.673Z","kind":"postrun-balance","symbol":"W1R2X","resourceId":"0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563","balances":{"A":"140000000000000000000","B":"30000000000000000000","C":"30000000000000000000"},"total":"200000000000000000000"}
+{"utc":"2026-12-06T00:12:06.825Z","kind":"postrun-balance","symbol":"W1R2Y","resourceId":"0xb10e2d527612073b26eecdfd717e6a320cf44b4afac2b0732d9fcbe2b7fa0cf6","balances":{"A":"170000000000000000000","B":"30000000000000000000","C":"0"},"total":"200000000000000000000"}

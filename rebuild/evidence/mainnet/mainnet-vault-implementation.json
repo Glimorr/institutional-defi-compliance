@@ -1,0 +1,19 @@
+{
+  "retrieved_utc": "2026-12-05T23:50:22.392921+00:00",
+  "url": "https://mainnet-rpc.rayls.com/",
+  "request": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "eth_getStorageAt",
+    "params": [
+      "0x1811630b90e6966573e809270a5e9316a25de6fe",
+      "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc",
+      "0xf23451"
+    ]
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": "0x000000000000000000000000d04deaba7fd06634764cbffe140011c69063ac77"
+  }
+}

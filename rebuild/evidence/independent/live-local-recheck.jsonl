@@ -1,0 +1,29 @@
+{"node":"A","label":"W1INDX deploy","hash":"0xfffaa2a22fb330b631165f06b69a07298b8a7d82e95936cbcb31793f05bfb485","status":"0x1","block":"0x4e0","pass":true}
+{"node":"A","label":"W1INDX register","hash":"0x6c872b7bcd6c6a6e749b42e6a5699b14e1a8b1482ef33218fa4e843885bef826","status":"0x1","block":"0x4e7","pass":true}
+{"node":"A","label":"W1INDX authorize","hash":"0x2a950e78097d53b05f80fbfa2dac47de8ff8cef89e15b3da2a6165b0b1c10fe6","status":"0x1","block":"0x4ee","pass":true}
+{"node":"A","label":"W1INDX submit","hash":"0xe80f63d8767b136c23328423fd18d598e5446fb987e8880a16fec0d9ab48fc51","status":"0x1","block":"0x4f6","pass":true}
+{"node":"H","label":"W1INDX approve","hash":"0x2b30443cb96be4f673e7f66cdf2bfb1168e27e7691edbc9bb0af7b506f9ec925","status":"0x1","block":"0x337","pass":true}
+{"node":"A","label":"W1INDX mint","hash":"0x6a3b5abdd6d7f894b9be30b50ccae159e33dd9b16c82306a302fca7c2b2e520c","status":"0x1","block":"0x597","pass":true}
+{"node":"A","label":"W1INDY deploy","hash":"0xa092cd7653fd9e42ce44337af2b2d516504200670ad6b6dfd901754651ffa0ba","status":"0x1","block":"0x59e","pass":true}
+{"node":"A","label":"W1INDY register","hash":"0x8014b46bc6f34e8f01855ac26d05dc66d8de9927a6c3786ba3788b259a7f29d4","status":"0x1","block":"0x5a4","pass":true}
+{"node":"A","label":"W1INDY authorize","hash":"0x65a11ba489db6cb414d2223b1e21475a657b9024efdeab83630f3edceec09b92","status":"0x1","block":"0x5ac","pass":true}
+{"node":"A","label":"W1INDY submit","hash":"0xb518694487e74cfb094d56e2167ca11791a6a45c3b91cd1c36028d396a9e2c8c","status":"0x1","block":"0x5b2","pass":true}
+{"node":"H","label":"W1INDY approve","hash":"0x5824cb80eaa10202508c670d51af2f0b243216c0e12cd1d51198e268e877b7ac","status":"0x1","block":"0x354","pass":true}
+{"node":"A","label":"W1INDY mint","hash":"0x7d3fd7f61565c35ea5bacac61faa393e119065cacf4ec7983bcf02739ab92b42","status":"0x1","block":"0x5c7","pass":true}
+{"node":"A","label":"fresh baseline X A to B","hash":"0x22afa788e0f734afa8af9e2eda483077b7a76d6758587d21ee24fd9e4de402bc","status":"0x1","block":"0x5ce","pass":true}
+{"node":"B","label":"fresh baseline X A to B","hash":"0x0600f6000944e4a36c4ff2d4fbb77a88cde2e74b8d8e80328c6b9e9aaa2dc4f3","status":"0x1","block":"0x5c4","pass":true}
+{"node":"A","label":"fresh baseline X A to C","hash":"0x5978f4616e6f08ede9ae725f96a7cd6231ba9b1ba449cb1a358cadf3f4e2c7b7","status":"0x1","block":"0x5e3","pass":true}
+{"node":"C","label":"fresh baseline X A to C","hash":"0xe5c1b691eeaee1a8ac991e86618bc414d6791b21e8252d98ca2546b4a7cd01d1","status":"0x1","block":"0x5ef","pass":true}
+{"node":"A","label":"fresh baseline Y A to B","hash":"0x526680282ad2d87a9508de9a33a65fb9b79df0904974fa4caf61bf998e77c4a9","status":"0x1","block":"0x5ee","pass":true}
+{"node":"B","label":"fresh baseline Y A to B","hash":"0xedbb1852ee3ce5d34fa69cb4fcea5f76f0bff45e0d903b0e5d3f9cbf7cb7d662","status":"0x1","block":"0x5de","pass":true}
+{"node":"H","label":"fresh freeze X/B","hash":"0x957d42257ddf5da85341f153321587481b35c9bcf404199ff424cbbdcb131507","status":"0x1","block":"0x37a","pass":true}
+{"node":"B","label":"fresh B/X outgoing","hash":"0x95b166251c88d4afefdc66ffddd919e4dab577455b11909152d0c45c44a6e2fa","status":"0x0","block":"0x5ec","pass":true}
+{"node":"B","label":"fresh B/X DvP","hash":"0x54efd480526708b8e496bca7d694f33991df7ab19320c5be918e8a1663cc6e2c","status":"0x0","block":"0x5f4","pass":true}
+{"node":"A","label":"fresh unaffected X/C","hash":"0x4410aa14b99cc5c385773ab04d101d9916868bd4f2c179cba0c39e358e1d09c1","status":"0x1","block":"0x615","pass":true}
+{"node":"C","label":"fresh unaffected X/C","hash":"0x5cd490fcdb5533d2622b27184ddb74117a7b4137551e2fa362bb28a7ac0bae5c","status":"0x1","block":"0x61f","pass":true}
+{"node":"A","label":"fresh unaffected Y/B","hash":"0x8112135e9de7cfe8572eaf2f53621e2d9982d998f6b646f0f335d12250445f06","status":"0x1","block":"0x624","pass":true}
+{"node":"B","label":"fresh unaffected Y/B","hash":"0x3fc4cecaa6fdb25ab7965709ea3cae57ade59f27cdb8c1d1adb9e6283e1b6846","status":"0x1","block":"0x612","pass":true}
+{"node":"H","label":"fresh restore X/B","hash":"0xffdd1e71e7f34ba0321c4a0f9387f6962e02983dee5114c3d4ec562e1ae157ad","status":"0x1","block":"0x399","pass":true}
+{"node":"A","label":"fresh restored X/B","hash":"0x08dbfa8133b7da48b369b475866b1b6f371391a44cda516ddc03aed998b9e662","status":"0x1","block":"0x63c","pass":true}
+{"node":"B","label":"fresh restored X/B","hash":"0x7486da6bc0eb9319a79aa9e726096182f428ed0f9e82690aedb591c3137cb86a","status":"0x1","block":"0x62b","pass":true}
+{"summary":true,"unique":28,"ok":28,"failed":0}
