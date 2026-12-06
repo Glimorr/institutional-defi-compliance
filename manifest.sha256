@@ -4,6 +4,9 @@ a0df33e75e08c27293a35415a1b2e814618d154fe4f1ffd92a42792c6c3f086d  ./assets/USDr.
 b52a8cfa2b1febc83b05f8c77e5e131e1fbf7fd34a9d4991600863d3497f1649  ./assets/cinematic.css
 90b57c3f9d24e578955abe4f3c9956fcf120024ea6da90594fd046fd6e5e49cb  ./assets/education-poster.jpg
 7320e64e211db747308cc3e546e5360d42f3790b7a14fba0504573790e17f124  ./assets/ethereum.svg
+5c9268ca134da910a5db4d62170a106140b688eb61c8b3d45e56e5ad2b9737ca  ./assets/evidence/PROVENANCE.md
+2f59dee028a38660c0d91eb5ae1af297cc1b0c3369d8546ea2a91b431d205650  ./assets/evidence/audit-cancelled-full.png
+c557048e824e3050e0906c59d0add42f70327a7c8a1699c023ad52518def8c0c  ./assets/evidence/audit-settled-full.png
 d02992931d3b4995624fb8536e3b943dd96f4b185be482385acf18ba22e409ca  ./assets/favicon.svg
 4efc9dfc36d1304c4ac29cbca57bcc0835e4aca54a3d26beeb61a59d43b8998c  ./assets/film-type.css
 10563baa0b4be28cc685cad609f785f20e1e6dd271cab341ff30b3281d91a538  ./assets/film-type.js
@@ -12,6 +15,9 @@ c700224149f9248587ccb1e1482bb01c1c779076c8c593720838877ad9643347  ./assets/fonts
 564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72  ./assets/fonts/SpaceGrotesk-OFL.txt
 acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72  ./assets/fonts/SpaceGrotesk.ttf
 a149b6970c97857f7d39cc4e24c231cc826a6ee073836b2bdacce431a4db45fd  ./assets/polygon.svg
+2d946cc55d16a0b87e346f7da04065e7e5875564bcd51680a222c48ba5bab252  ./assets/rail-world.js
+2dd41940458b9a41ea274ca9f314fa087fbe25c3be39a6e2dbafcc4009a8ba40  ./assets/rail.css
+73012316185d7fdb2b5da8fa0c3239487c7ca14102544305151e0ed3bfc354a2  ./assets/rail.js
 8826331c368eb5b44452fc74ee78b6fff96bc5fc4b4210464ef7fe39c34d0f4a  ./assets/rayls-dark.svg
 d234834cf3f95c129df5fb1535d42528af7d32aa1210f24946e18a72d5c67afc  ./assets/rayls.svg
 022e1b1ac435756c072de1b7df4920b212bd3291ee3c7f066bd3b778cd6b1f06  ./assets/rebuild.css
@@ -27,7 +33,7 @@ e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6  ./assets/three
 528fdc5e10363fab2e95deba940a01f3588a2ab954fd132ad820c964952e03b7  ./evidence/observed-results.json
 956d8b66ab88cc678b023ee873a8141418db66e9db868da63c66c02cafe5d424  ./evidence/run-1-excerpt.txt
 6c240caf363c2b5de635d51453d7e551481d45b3db7f8b00d5ca85f894963927  ./evidence/run-2-excerpt.txt
-005f66d9907a5c6acc790fdfe90e449ad76246705bde71f43ca073715108a781  ./index.html
+85dca230d948d00ac7f2baff3e1ad433dd4ef79daf63a501476b322b887e8369  ./index.html
 5c8f598a026f63e7eb622142327a60911deea274a514bc3540276f1a6e5180d6  ./rebuild/CLAIMS.md
 3adfc55a815f121ebf34aff927bfbc12430309e7372ad0fbbb58db91a8ae783d  ./rebuild/EVIDENCE-SCOPE.md
 ce52c794282886adef0338b609df6fe795e8ad2acbb9a7b71cd0b8ada42329ba  ./rebuild/README.md
